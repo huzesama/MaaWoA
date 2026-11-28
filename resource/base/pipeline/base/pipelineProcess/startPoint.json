@@ -20,10 +20,11 @@
     "detectEntryAirportPage": {
         //检测进入机场后的页面
         "recognition": {
-            "type": "Or",
+            "type": "And",
             "param": {
-                "any_of": [
+                "all_of": [
                     "__classifyEntryAirportPage__",
+                    "locateMenuButton",
                     "__findMenu__"
                 ]
             }
