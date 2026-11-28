@@ -683,6 +683,20 @@
             }
         }
     },
+    "__cstGetMenuButton__": {
+        //缓存menu/back
+        "recognition": {
+            "type": "Custom",
+            "param": {
+                "custom_recognition": "roiManager",
+                "custom_recognition_param": {
+                    "roi_name": "__MenuButton__",
+                    "model": "MaaWoA-widget.onnx",
+                    "expected": "menuButton"
+                }
+            }
+        }
+    },
     //
     //------------------ROI缓存·END------------------
     //
