@@ -38,6 +38,25 @@
             "detectPage"
         ]
     },
+
+    "popErrorCard": {
+        // 错误弹窗
+        "recognition": {
+            "type": "And",
+            "param": {
+                "all_of": [
+                    "__detectErrorCard__",
+                    "__cmatchErrorUniversalConfirm__"
+                ],
+                "box_index": 1
+            }
+        },
+        "action": "Click",
+        "post_delay": 1500,
+        "next": [
+            "detectPage"
+        ]
+    },
     "checkUpgradeCard": {
         "recognition": {
             "type": "And",
