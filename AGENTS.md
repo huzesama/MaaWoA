@@ -61,6 +61,46 @@ ResultsVec results = param_.connected
 > ⚠️ 不要为了拿多结果去改 `And` 链里节点的 `connected` 或顺序 ——
 > `And` 的 `box_index` 和兄弟依赖要求严格顺序，改了就破坏语义。
 
+### 还要保证「单独跑也能得到同样结果」
+
+`inverseDiff` 每次都会用 `context.run_recognition()` **重跑** `filter_node_name`，那是**新任务**
+——`sub_filtered_boxes_` 不在了，`roi` 引用别的节点时只能从缓存拿到 **1 个整体框**。
+
+所以 `filter_node_name` 指向的节点必须满足：**脱离原本的兄弟上下文，单独跑也能得到同样的结果**。
+
+| 情况 | 单独跑的结果 |
+|---|---|
+| `roi` 是固定区域 / 全屏 | ✅ 一致 |
+| `roi` 引用另一个**单结果**节点 | ✅ 一致（都是 1 个） |
+| `roi` 引用另一个**多结果**节点 | ❌ **退化成 1 个框**，结果跟着变 |
+
+### 遇到退化时的标准修法
+
+用 `rectOffset` 包一层，直接读源节点的**运行时缓存**，不要重新跑：
+
+```jsonc
+"__xxxZone__": {
+    "recognition": { "type": "Custom", "param": {
+        "custom_recognition": "rectOffset",
+        "custom_recognition_param": {
+            "node_name": "<要复用其结果的原节点>",
+            "filter": true,          // ★ 必须 true，拿全量 filtered
+            "offset": [0, 0, 0, 0]
+        }
+    }}
+}
+```
+
+```diff
+- "filter_node_name": "<原节点>"
++ "filter_node_name": "__xxxZone__"
+```
+
+这个包装节点**不需要加进 `And` 链**：只要原节点在链里跑过，缓存里就有它的结果。
+
+实例（2026-11-30）：`__cmatchTimeBarNoTime__` 在链里有 9 个 ROI → 2 个结果；被 `inverseDiff`
+重跑时只剩 1 个 ROI → 0 个结果 → 报 `filter_no_filtered`。
+
 ## 校验
 
 ```powershell
