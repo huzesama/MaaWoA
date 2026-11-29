@@ -1023,15 +1023,27 @@
             }
         }
     },
+    "__cstPackingTimeBarNoTimeFiltered__": {
+        "recognition": {
+            "type": "Custom",
+            "param": {
+                "custom_recognition": "rectOffset",
+                "custom_recognition_param": {
+                    "node_name": "__cmatchTimeBarNoTime__",
+                    "filter": true
+                }
+            }
+        }
+    },
     "__cstGetInverseTimeBarExcludeType__": {
         "recognition": {
             "type": "Custom",
             "param": {
                 "custom_recognition": "inverseDiff",
                 "custom_recognition_param": {
-                    "filter_node_name": "__cmatchTimeBarNoTime__",
+                    "filter_node_name": "__cstPackingTimeBarNoTimeFiltered__",
                     "exclude_node_name": "__cmatchTimeBarExcludeType__",
-                    "batch": false,
+                    "batch": true,
                     "contains": true,
                     "full_reco": true
                 }
