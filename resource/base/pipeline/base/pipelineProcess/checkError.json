@@ -36,9 +36,18 @@
         "post_wait_freezes": 200,
         "next": [
             "detectPage"
-        ]
+        ],
+        "focus": {
+            "Node.Recognition.Succeeded": {
+                "content": "$pipeline.checkBack.Node.Recognition.Succeeded",
+                "display": [
+                    "log",
+                    "toast",
+                    "notification"
+                ]
+            }
+        }
     },
-
     "popErrorCard": {
         // 错误弹窗
         "recognition": {
@@ -55,7 +64,17 @@
         "post_delay": 1500,
         "next": [
             "detectPage"
-        ]
+        ],
+        "focus": {
+            "Node.Recognition.Succeeded": {
+                "content": "$pipeline.popErrorCard.Node.Recognition.Succeeded",
+                "display": [
+                    "log",
+                    "toast",
+                    "notification"
+                ]
+            }
+        }
     },
     "checkUpgradeCard": {
         "recognition": {
@@ -80,6 +99,16 @@
         "post_wait_freezes": 200,
         "next": [
             "detectPage"
-        ]
+        ],
+        "focus": {
+            "Node.Recognition.Succeeded": {
+                "content": "$pipeline.checkUpgradeCard.Node.Recognition.Succeeded",
+                "display": [
+                    "log",
+                    "toast",
+                    "notification"
+                ]
+            }
+        }
     }
 }

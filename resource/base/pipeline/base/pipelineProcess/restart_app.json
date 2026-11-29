@@ -15,8 +15,8 @@
                 "display": [
                     "log",
                     "toast",
-                    "dialog",
-                    "notification"
+                    "notification",
+                    "dialog"
                 ]
             }
         }
@@ -34,8 +34,8 @@
                 "display": [
                     "log",
                     "toast",
-                    "dialog",
-                    "notification"
+                    "notification",
+                    "dialog"
                 ]
             }
         }
@@ -55,8 +55,8 @@
                 "display": [
                     "log",
                     "toast",
-                    "dialog",
-                    "notification"
+                    "notification",
+                    "dialog"
                 ]
             }
         }

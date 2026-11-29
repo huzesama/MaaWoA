@@ -76,6 +76,17 @@
         },
         "next": [
             "startApp"
-        ]
+        ],
+        "focus": {
+            "Node.PipelineNode.Failed": {
+                "content": "$pipeline.unattendedMode.focus.Node.PipelineNode.Failed",
+                "display": [
+                    "log",
+                    "toast",
+                    "notification",
+                    "dialog"
+                ]
+            }
+        }
     }
 }
