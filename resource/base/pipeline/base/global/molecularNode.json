@@ -57,7 +57,7 @@
         }
     },
     "__conditionLoading__": {
-        //识别错误率较高的机场页加载
+        //识别正确率覆盖不全面的机场加载
         "recognition": {
             "type": "And",
             "param": {

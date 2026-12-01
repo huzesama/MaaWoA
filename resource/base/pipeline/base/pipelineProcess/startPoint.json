@@ -1,6 +1,6 @@
 {
     "detectPage": {
-        //检测当前所在页面//next列表由base选项unknownPageWaitting覆盖
+        //检测当前所在页面
         "anchor": {
             "afterStart": "finishNode"
         },
@@ -12,7 +12,7 @@
             "[JumpBack]detectHomePage", //主页
             "[JumpBack]detectLoadingPage", //加载页面
             "[JumpBack]detectErrorPage" //错误页面
-        ],
+        ], // next列表由base选项unknownPageWaitting覆盖
         "on_error": [
             "checkAll"
         ]
@@ -34,7 +34,7 @@
             "[JumpBack]locateMenuButton", // max_hit=1
             "[JumpBack]locateAirlineCardList", // max_hit=1
             "startLoopAction"
-        ]
+        ] // next列表由选项acceptDailyUniqueContractsType覆写
     },
     "detectAirportSelectPage": {
         "recognition": {
