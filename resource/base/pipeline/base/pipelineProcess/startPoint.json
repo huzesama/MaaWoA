@@ -11,7 +11,8 @@
             "[JumpBack]detectAirportSelectPage", //机场选择页
             "[JumpBack]detectHomePage", //主页
             "[JumpBack]detectLoadingPage", //加载页面
-            "[JumpBack]detectErrorPage" //错误页面
+            "[JumpBack]detectErrorPage", //错误页面
+            "[JumpBack]detectLoadingShortOnce"
         ], // next列表由base选项unknownPageWaitting覆盖
         "on_error": [
             "checkAll"
