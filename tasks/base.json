@@ -38,11 +38,8 @@
             },
             "option": [
                 "unknownPageWaitting",
-                "enableTower",
-                "randomSelectStand",
                 "ONNX",
-                "acceptDailyUniqueContractsType",
-                "bribery"
+                "acceptDailyUniqueContractsType"
             ]
         },
         {
