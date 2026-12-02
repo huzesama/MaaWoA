@@ -11,8 +11,7 @@
                 "detectAirportSelectPage": {
                     //更改只从列表选择
                     "next": [
-                        "detectAitportList",
-                        "finishNode"
+                        "detectAitportList"
                     ]
                 },
                 "detectAitportList": {
