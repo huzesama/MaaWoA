@@ -42,6 +42,9 @@
                         "detectEntryAirportPage": {
                             //从筛选器准备改为点击合同管理，检测特殊入港合同数量阈值
                             "next": [
+                                "[JumpBack]locateCrewUsedBox", // max_hit=1
+                                "[JumpBack]locateMenuButton", // max_hit=1
+                                "[JumpBack]locateAirlineCardList", // max_hit=1
                                 "[JumpBack]detectLoadingShortOnce",
                                 "dailyUniqueContract.detectDockerContractNotice",
                                 "[JumpBack]detectFilter",
