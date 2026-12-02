@@ -41,7 +41,7 @@
             "win32": {
                 "mouse": "Seize",
                 "keyboard": "Seize",
-                "screencap": "FramePool"
+                "screencap": "PrintWindow"
             }
         },
         {
@@ -106,7 +106,7 @@
             "win32": {
                 "mouse": "PostMessage",
                 "keyboard": "PostMessage",
-                "screencap": "FramePool"
+                "screencap": "PrintWindow"
             }
         },
         {
