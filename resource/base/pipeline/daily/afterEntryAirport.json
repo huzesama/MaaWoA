@@ -96,11 +96,11 @@
             }
         },
         "next": [
-            "actionRequiringSelect",
-            "[JumpBack]actionRequiringSelectDeparture",
-            "[JumpBack]conditionNoneDeparture",
-            "[JumpBack]actionRequireSelectBribeType",
-            "[JumpBack]entryDocker",
+            "[JumpBack]actionRequiringSelect",
+            "actionRequiringSelectDeparture",
+            "conditionNoneDeparture",
+            "actionRequireSelectBribeType",
+            "entryDocker",
             "finishWithDelay"
         ]
     }
