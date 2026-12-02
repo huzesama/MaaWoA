@@ -146,7 +146,7 @@
             "ocrAirportListIATA",
             "selectTargetIATA",
             "finishNode"
-        ]
+        ] // next列表由任务dailyUniqueArrival覆写
     },
     "resetAirportList": {
         //重置机场选择列表的定位，使INN可见
