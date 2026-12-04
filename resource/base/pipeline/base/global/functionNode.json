@@ -2,11 +2,21 @@
     //存放功能型节点，直接加入next列表或其他引用方式
     "updateAllExtraActionCard": {
         "recognition": {
-            "type": "Or",
+            "type": "And",
             "param": {
-                "any_of": [
-                    "__updateActionAssignCrewCardAndWidget__",
-                    "__cstUpdateStandSelectCard__"
+                "all_of": [
+                    "__cstUpdateFlight_infoCard__",
+                    {
+                        "recognition": {
+                            "type": "Or",
+                            "param": {
+                                "any_of": [
+                                    "__updateActionAssignCrewCardAndWidget__",
+                                    "__cstUpdateStandSelectCard__"
+                                ]
+                            }
+                        }
+                    }
                 ]
             }
         }
