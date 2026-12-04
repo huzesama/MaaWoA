@@ -243,8 +243,13 @@
                 {
                     "name": "Yes",
                     "pipeline_override": {
-                        "__cmtachStandSelectOption__": {
-                            "order_by": "Random" //由base选项randomSelectStand覆写
+                        "__cstGetStandOptionExcludeNotPurchased__": {
+                            "custom_recognition_param": {
+                                "filter_node_name": "__cmtachStandSelectOption__",
+                                "exclude_node_name": "__cmatchWollarInStandSelectOption__",
+                                "batch": false,
+                                "full_reco": true
+                            }
                         }
                     }
                 },

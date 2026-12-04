@@ -30,7 +30,7 @@
     "pi.task.option.enableContractsManagerOffersAccept.name": "Automatic Contract Acceptance",
     "pi.task.option.enableContractsManagerOffersAccept.description": "Automatically accept contract invitations from other players at the current airport.\n⚠ This feature will claim unique arrival contracts to clear the notification on the contract management entry.",
     "pi.task.option.randomSelectStand.name": "Random Stand",
-    "pi.task.option.randomSelectStand.description": "Randomly select a stand for arriving flights. Even stands that are not unlocked will be included as random targets. If disabled, only the first stand will be selected.",
+    "pi.task.option.randomSelectStand.description": "Randomly select a stand for arriving flights. If disabled, only the first currently displayed stand will be selected.",
     "pi.task.option.unknownPageWaitting.name": "Page Waiting",
     "pi.task.option.unknownPageWaitting.description": "Wait when not on the home page, airport selection, or flight handling interface. If the option is disabled, it will immediately try to exit; if exiting fails, it will restart the game.\nNote: This feature is not recommended. If manual intervention is needed, it is more advisable to stop the task first.",
     "pi.task.option.ONNX.name": "🧠Neural Network Detection",

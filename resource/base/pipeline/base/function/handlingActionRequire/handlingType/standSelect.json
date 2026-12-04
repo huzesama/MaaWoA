@@ -13,7 +13,6 @@
         },
         "next": [
             "clickFlight_infoYellowButtonWithCache",
-            "conditionExistNotPurchasedStand",
             "baseStandSelect",
             "resetStandSelectList",
             "finishWithCapture"
@@ -21,23 +20,6 @@
         "focus": {
             "Node.Recognition.Succeeded": "$pipeline.actionRequireStandSelect.focus.Node.Recognition.Succeeded"
         }
-    },
-    "conditionExistNotPurchasedStand": {
-        "recognition": {
-            "type": "And",
-            "param": {
-                "all_of": [
-                    "__cstGetStandSelectCard__", //无论是否有缓存都至少运行一次确保存在有效BOX
-                    "__cmtachStandSelectOption__",
-                    "__cmatchWollarInStandSelectOption__"
-                ],
-                "box_index": 1
-            }
-        },
-        "next": [
-            "resetStandSelectList",
-            "baseStandSelect"
-        ]
     },
     "resetStandSelectList": {
         //当前界面既不满足规划器预选也不满足存在可选机位的兜底选择
@@ -73,13 +55,27 @@
             "finishNode"
         ]
     },
+    "__cstGetStandOptionExcludeNotPurchased__": {
+        "recognition": {
+            "type": "Custom",
+            "param": {
+                "custom_recognition": "inverseDiff",
+                "custom_recognition_param": {
+                    "filter_node_name": "__cmtachStandSelectOption__",
+                    "exclude_node_name": "__cmatchWollarInStandSelectOption__",
+                    "batch": false,
+                    "full_reco": false // full_reco由选项randomSelectStand覆写
+                }
+            }
+        }
+    },
     "baseStandSelect": {
         "recognition": {
             "type": "And",
             "param": {
                 "all_of": [
                     "__cstGetStandSelectCard__", //无论是否有缓存都至少运行一次确保存在有效BOX
-                    "__cmtachStandSelectOption__"
+                    "__cstGetStandOptionExcludeNotPurchased__"
                 ],
                 "box_index": 1
             }

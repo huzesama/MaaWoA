@@ -30,7 +30,7 @@
     "pi.task.option.enableContractsManagerOffersAccept.name": "自動合約接收",
     "pi.task.option.enableContractsManagerOffersAccept.description": "在目前機場自動接收來自其他玩家的合約邀請\n⚠此功能會領取特殊入港合約以消除合約管理入口的訊息提示",
     "pi.task.option.randomSelectStand.name": "隨機機位",
-    "pi.task.option.randomSelectStand.description": "為降落的航班隨機選擇機位，即使沒有解鎖的機位也會成為隨機選擇的目標。關閉選項則只選擇第一個機位。",
+    "pi.task.option.randomSelectStand.description": "為降落的航班隨機選擇機位。關閉選項則只選擇目前顯示的第一個機位。",
     "pi.task.option.unknownPageWaitting.name": "頁面等待",
     "pi.task.option.unknownPageWaitting.description": "當不在主頁、機場選擇、航班處理的介面時進行等待。如果關閉選項則會立即嘗試退出，退出失敗則會重新啟動遊戲。\n注意：該功能並不推薦使用，如需人工介入，更建議先停止任務。",
     "pi.task.option.ONNX.name": "🧠神經網路偵測",
