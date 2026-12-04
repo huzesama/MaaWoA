@@ -60,5 +60,13 @@
                 ]
             }
         }
+    },
+    "processUpOurplay": {
+        "action": {
+            "type": "StartApp",
+            "param": {
+                "package": "com.excean.splay"
+            }
+        }
     }
 }
