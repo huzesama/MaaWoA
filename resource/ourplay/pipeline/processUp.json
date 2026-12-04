@@ -1,0 +1,44 @@
+{
+    "startApp": {
+        "action": "DoNothing",
+        "anchor": {
+            "afterStop": "finishNode"
+        },
+        "next": [
+            "[Anchor]afterStart"
+        ],
+        "focus": {
+            "Node.Action.Starting": {
+                "content": "$ourplay.pipeline.restartApp.focus",
+                "display": [
+                    "log",
+                    "toast"
+                ]
+            }
+        }
+    },
+    "stopApp": {
+        "action": "DoNothing",
+        "next": [
+            "[Anchor]afterStop"
+        ],
+        "focus": null
+    },
+    "restartApp": {
+        "anchor": {
+            "afterStop": "startApp"
+        },
+        "next": [
+            "stopApp"
+        ],
+        "focus": null
+    },
+    "processUpOurplay": {
+        "action": {
+            "type": "StartApp",
+            "param": {
+                "package": "com.excean.splay"
+            }
+        }
+    }
+}

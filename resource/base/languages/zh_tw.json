@@ -102,5 +102,7 @@
     "pipeline.restartApp.focus.Node.Action.Starting": "♻️開始重新啟動遊戲",
     "pipeline.restartApp.focus.Node.Action.Succeeded": "♻️停止/啟動動作成功",
     "pipeline.restartApp.focus.Node.Action.Failed": "⚠️停止/啟動動作失敗",
-    "desktop.pipeline.restartApp.focus": "🟡非 Android／模擬器控制器跳過停止/啟動"
+    "desktop.pipeline.restartApp.focus": "🟡非 Android／模擬器控制器跳過停止/啟動",
+    "ourplay.pipeline.restartApp.focus": "🟡 ourplay 跳過停止/啟動",
+    "pi.task.processUpOurplay.name": "啟動 ourplay"
 }

@@ -102,5 +102,7 @@
     "pipeline.restartApp.focus.Node.Action.Starting": "♻️Starting game restart",
     "pipeline.restartApp.focus.Node.Action.Succeeded": "♻️Stop / start action succeeded",
     "pipeline.restartApp.focus.Node.Action.Failed": "⚠️Stop / start action failed",
-    "desktop.pipeline.restartApp.focus": "🟡Skipping stop / start for non-Android/emulator controller"
+    "desktop.pipeline.restartApp.focus": "🟡Skipping stop / start for non-Android/emulator controller",
+    "ourplay.pipeline.restartApp.focus": "🟡Skipping stop / start for ourplay",
+    "pi.task.processUpOurplay.name": "Launch ourplay"
 }

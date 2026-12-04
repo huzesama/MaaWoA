@@ -126,6 +126,14 @@
             "path": [
                 "./resource/base"
             ]
+        },
+        {
+            "name": "ourplay",
+            "path": [
+                "./resource/base",
+                "./resource/ourplay"
+            ],
+            "controller": ["Adb"]
         }
     ],
     "agent": [
