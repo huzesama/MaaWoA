@@ -72,6 +72,9 @@
             -4,
             -4
         ],
+        "anchor": {
+            "__anchor.YellowButtonByROI__": "__cstGetFlight_infoCard__"
+        },
         "next": [
             "handlingAssignCrew",
             "updateCrewUsedBefore",
@@ -99,6 +102,135 @@
         },
         "focus": {
             "Node.Recognition.Starting": "$pipeline.updateCrewUsed.focus.Node.Recognition.Starting"
+        }
+    },
+    "__cmatchFlight_infoTimeLimitPass": {
+        "recognition": {
+            "type": "ColorMatch",
+            "param": {
+                "method": 40,
+                "lower": [
+                    12,
+                    127,
+                    252
+                ],
+                "upper": [
+                    16,
+                    131,
+                    255
+                ],
+                "connected": true
+            }
+        }
+    },
+    "__cstReverseHandlingTimeLimitInFlightInfoCard__": {
+        "recognition": {
+            "type": "Custom",
+            "param": {
+                "custom_recognition": "rectOffset",
+                "custom_recognition_param": {
+                    "node_name": "__cmatchYellowButtonByROI__",
+                    "filter": false,
+                    "offset": [
+                        0,
+                        "-6.25*h", //"-4.85*h",
+                        0,
+                        "-0.3*h" // 1.4h/2
+                    ]
+                }
+            }
+        }
+    },
+    "__cstReverseHandlingTimeLimit2Remaining__": {
+        "recognition": {
+            "type": "Custom",
+            "param": {
+                "custom_recognition": "rectOffset",
+                "custom_recognition_param": {
+                    "node_name": "__cstReverseHandlingTimeLimitInFlightInfoCard__",
+                    "filter": false,
+                    "offset": [
+                        0,
+                        "0.75*h+0.0625*h", //"-4.85*h-",
+                        0,
+                        "-0.75*h-0.125*h" // 1.4h/2
+                    ]
+                }
+            }
+        }
+    },
+    "__cstReverseEstimationByRemaining__": {
+        "recognition": {
+            "type": "Custom",
+            "param": {
+                "custom_recognition": "rectOffset",
+                "custom_recognition_param": {
+                    "node_name": "__cstReverseHandlingTimeLimit2Remaining__",
+                    "filter": false,
+                    "offset": [
+                        0,
+                        "2*h",
+                        0,
+                        0
+                    ]
+                }
+            }
+        }
+    },
+    "__cmatchRemainingInReverseZone__": {
+        "recognition": {
+            "type": "ColorMatch",
+            "param": {
+                "roi": "__cstReverseHandlingTimeLimit2Remaining__",
+                "method": 40,
+                "lower": [
+                    12,
+                    127,
+                    252
+                ],
+                "upper": [
+                    16,
+                    131,
+                    255
+                ],
+                "connected": true,
+                "count": 190
+            }
+        }
+    },
+    "__cmatchEstimationInReverseZone__": {
+        "recognition": {
+            "type": "ColorMatch",
+            "param": {
+                "roi": "__cstReverseEstimationByRemaining__",
+                "method": 40,
+                "lower": [
+                    71,
+                    142,
+                    218
+                ],
+                "upper": [
+                    75,
+                    146,
+                    222
+                ],
+                "connected": true
+            }
+        }
+    },
+    "__conditionFlight_infoTimeLimitPass__": {
+        "recognition": {
+            "type": "And",
+            "param": {
+                "all_of": [
+                    "__cmatchYellowButtonByROI__",
+                    "__cstReverseHandlingTimeLimitInFlightInfoCard__",
+                    "__cstReverseHandlingTimeLimit2Remaining__",
+                    "__cstReverseEstimationByRemaining__",
+                    "__cmatchRemainingInReverseZone__",
+                    "__cmatchEstimationInReverseZone__"
+                ]
+            }
         }
     },
     "handlingAssignCrew": {

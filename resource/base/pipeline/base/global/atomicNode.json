@@ -1144,20 +1144,6 @@
             }
         }
     },
-    "__tmatchFlight_infoTimeLimitPass": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": "__cstGetFlight_infoCard__",
-                "template": [
-                    "航班信息-时限通过.png"
-                ],
-                "green_mask": true,
-                "method": 10001,
-                "threshold": 0.8
-            }
-        }
-    },
     "__cstOffsetYellowButton2PreviousColumnInFlightCard__": {
         "recognition": {
             "type": "Custom",

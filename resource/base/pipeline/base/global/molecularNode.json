@@ -142,12 +142,13 @@
     },
     //------------------MATCH·END------------------
     "__conditionAssignCrewPass__": {
-        //前置ROI：__cstGetFlight_infoCard__、__cstGetAssignCrewCard__
+        // 前置ROI：__cstGetFlight_infoCard__、__cstGetAssignCrewCard__
+        // anchor：__anchor.YellowButtonByROI__
         "recognition": {
             "type": "Or",
             "param": {
                 "any_of": [
-                    "__tmatchFlight_infoTimeLimitPass",
+                    "__conditionFlight_infoTimeLimitPass__",
                     "__tmatchAssignCrewCardPlusButtonBeGray__"
                 ]
             }
