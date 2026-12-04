@@ -103,6 +103,8 @@
     "pipeline.restartApp.focus.Node.Action.Succeeded": "♻️停止/启动动作成功",
     "pipeline.restartApp.focus.Node.Action.Failed": "⚠️停止/启动动作失败",
     "desktop.pipeline.restartApp.focus": "🟡非 Android/emulator 控制器跳过停止/启动",
-    "ourplay.pipeline.restartApp.focus": "🟡ourplay 跳过停止/启动",
-    "pi.task.processUpOurplay.name": "启动 ourplay"
+    "pi.resource.label.ourplay.name": "OurPlay",
+    "pi.task.processUpOurplay.name": "📱启动 OurPlay",
+    "pi.task.processUpOurplay.description": "在Android端中通过该独立任务将ourplay提升特权进程。通用资源中的部分功能在ourplay中不可用。",
+    "ourplay.pipeline.restartApp.focus": "🟡OurPlay 跳过停止/启动"
 }

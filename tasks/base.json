@@ -1,23 +1,22 @@
 {
     "task": [
         {
-            //日常特殊入港
-            "name": "dailyUniqueArrival",
+            "name": "dailyUniqueArrival", // 日常特殊入港
             "label": "$pi.task.dailyUniqueArrival.name",
             "entry": "unattendedMode",
             "default_check": true,
             "description": "$pi.task.dailyUniqueArrival.description",
             "pipeline_override": {
                 "detectAirportSelectPage": {
-                    //更改只从列表选择
+                    // 更改只从列表选择
                     "next": [
                         "detectAitportList"
                     ]
                 },
                 "detectAitportList": {
-                    //只更改选择方式
+                    // 只更改选择方式
                     "next": [
-                        "[JumpBack]resetAirportList", //该节点不含next
+                        "[JumpBack]resetAirportList", // 该节点不含next
                         "dailyUniqueContract.detectUniqueAirport",
                         "dailyUniqueContract.selectUniqueAirport",
                         "dailyUniqueContract.detectAitportListEnd",
@@ -25,7 +24,7 @@
                     ]
                 },
                 "detectAirport_info": {
-                    //检测机场信息面板不再OCR IATA而是直接进入
+                    // 检测机场信息面板不再OCR IATA而是直接进入
                     "next": [
                         "entryAirport",
                         "finishNode"
@@ -42,8 +41,7 @@
             ]
         },
         {
-            //挂机
-            "name": "unattendedMode",
+            "name": "unattendedMode", // 挂机
             "label": "$pi.task.unattendedMode.name",
             "entry": "unattendedMode",
             "default_check": true,
@@ -58,11 +56,11 @@
             ]
         },
         {
-            // 启动ourplay
-            "name": "processUpOurplay",
+            "name": "processUpOurplay", // 启动ourplay
             "label": "$pi.task.processUpOurplay.name",
             "entry": "processUpOurplay",
             "default_check": true,
+            "description": "$pi.task.processUpOurplay.description",
             "resource": ["ourplay"],
             "controller": ["Adb"]
         }

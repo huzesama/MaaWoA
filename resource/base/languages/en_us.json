@@ -103,6 +103,8 @@
     "pipeline.restartApp.focus.Node.Action.Succeeded": "♻️Stop / start action succeeded",
     "pipeline.restartApp.focus.Node.Action.Failed": "⚠️Stop / start action failed",
     "desktop.pipeline.restartApp.focus": "🟡Skipping stop / start for non-Android/emulator controller",
-    "ourplay.pipeline.restartApp.focus": "🟡Skipping stop / start for ourplay",
-    "pi.task.processUpOurplay.name": "Launch ourplay"
+    "pi.resource.label.ourplay.name": "OurPlay",
+    "pi.task.processUpOurplay.name": "📱Launch ourplay",
+    "pi.task.processUpOurplay.description": "On Android, use this standalone task to elevate OurPlay to a privileged process. Some features in Universal Resources are unavailable in OurPlay.",
+    "ourplay.pipeline.restartApp.focus": "🟡Skipping stop / start for ourplay"
 }

@@ -129,6 +129,7 @@
         },
         {
             "name": "ourplay",
+            "label": "$pi.resource.label.ourplay.name",
             "path": [
                 "./resource/base",
                 "./resource/ourplay"
