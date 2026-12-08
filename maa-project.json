@@ -80,7 +80,7 @@
         "github": "https://github.com/huzesama/MaaWoA",
         "initialTemplate": "agent",
         "slug": "maawoa",
-        "version": "1.2.0-beta.1"
+        "version": "1.2.0"
     },
     "python": {
         "devCommand": [
