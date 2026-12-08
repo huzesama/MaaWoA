@@ -116,34 +116,6 @@
             "finishNode"
         ]
     },
-
-    "conditionNoneDeparture": {
-        "enabled": false, // enabled由选项de-icingCompatible覆写
-        "recognition": {
-            "type": "And",
-            "param": {
-                "all_of": [
-                    "__cstGetFilterDepartureButtonBox__",
-                    "__cmatchFilterButtonBox__",
-                    "__cstRelocateFilterButtonBox__",
-                    "__cmatchFilterButtonBox2__",
-                    "__ocrFilterNoneActionRequire__",
-                    "__findDepartureType__"
-                ],
-                "box_index": 5
-            }
-        },
-        "action": "Click",
-        "post_wait_freezes": {
-            "time": 100,
-            "method": 3
-        },
-        "next": [
-            "actionRequireBribeFlight",
-            "actionRequireUpgradeContract",
-            "finishNode"
-        ]
-    },
     "clickFlight_infoYellowButtonWithCache": {
         "recognition": {
             "type": "And",

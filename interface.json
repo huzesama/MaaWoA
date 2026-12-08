@@ -129,7 +129,7 @@
         },
         {
             "name": "ourplay",
-            "label": "$pi.resource.label.ourplay.name",
+            "label": "$ourplay.pi.resource.label.ourplay.name",
             "path": [
                 "./resource/base",
                 "./resource/ourplay"
@@ -151,9 +151,11 @@
     ],
     "import": [
         "./tasks/base.json",
+        "./tasks/ourplay.json",
         "./resource/base/option/dailyUnique.json",
         "./resource/base/option/base.json",
-        "./resource/base/option/onnx.json"
+        "./resource/base/option/onnx.json",
+        "./resource/base/option/ourplay.json"
     ],
     "preset": [
         {

@@ -1,0 +1,44 @@
+{
+    "task": [
+        {
+            "name": "processUpOurplay", // 启动ourplay
+            "label": "$ourplay.pi.task.processUpOurplay.name",
+            "entry": "startApp",
+            "default_check": true,
+            "description": "$ourplay.pi.task.processUpOurplay.description",
+            "resource": [
+                "ourplay"
+            ],
+            "controller": [
+                "Adb"
+            ],
+            "pipeline_override": {
+                "startApp": {
+                    "action": {
+                        "type": "StartApp",
+                        "param": {
+                            "package": "com.excean.gspace"
+                        }
+                    },
+                    "anchor": {},
+                    "next": [],
+                    "focus": {
+                        "Node.Action.Succeeded": "$pipeline.restartApp.focus.Node.Action.Succeeded",
+                        "Node.Action.Failed": {
+                            "content": "$pipeline.restartApp.focus.Node.Action.Failed",
+                            "display": [
+                                "log",
+                                "toast",
+                                "notification",
+                                "dialog"
+                            ]
+                        }
+                    }
+                }
+            },
+            "option": [
+                "ourplaySource"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,31 @@
+{
+    "option": {
+        "ourplaySource": {
+            "type": "select",
+            "resource": "ourplay",
+            "label": "$ourplay.pi.task.option.ourplaySource.name",
+            "description": "$ourplay.pi.task.option.ourplaySource.description",
+            "cases": [
+                {
+                    "name": "official",
+                    "label": "$ourplay.pi.task.option.ourplaySource.official.name",
+                    "pipeline_override": {
+                        "startApp": {
+                            "package": "com.excean.gspace"
+                        }
+                    }
+                },
+                {
+                    "name": "channel",
+                    "label": "$ourplay.pi.task.option.ourplaySource.channel.name",
+                    "pipeline_override": {
+                        "startApp": {
+                            "package": "com.excean.splay"
+                        }
+                    }
+                }
+            ],
+            "default_case": "official"
+        }
+    }
+}

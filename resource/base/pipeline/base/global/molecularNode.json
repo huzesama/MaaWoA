@@ -104,42 +104,6 @@
             }
         }
     },
-    "__ocrFilterNoneActionRequire__": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": "__cmatchFilterButtonBox2__",
-                "expected": [
-                    "^0/\\d+$"
-                ],
-                "replace": [
-                    [
-                        "\\|",
-                        "/"
-                    ]
-                ],
-                "only_rec": true
-            }
-        }
-    },
-    "__findDepartureType__": {
-        "recognition": {
-            "type": "And",
-            "param": {
-                "all_of": [
-                    "__cmatchActionRequire__",
-                    "__cstReverseFlightTypeLocationByActionRequire__",
-                    "__cmatchFlightTypeInReverseBox__",
-                    "__cstReverseActionRequireTypeLocation__",
-                    "__cmatchActionRequireTypeInReverseBox__",
-                    "__cstReverseActionRequireLocation__",
-                    "__cmatchActionRequireInReverse__",
-                    "__tmatchActionRequireDepartureType__"
-                ],
-                "box_index": 7
-            }
-        }
-    },
     //------------------MATCH·END------------------
     "__conditionAssignCrewPass__": {
         // 前置ROI：__cstGetFlight_infoCard__、__cstGetAssignCrewCard__

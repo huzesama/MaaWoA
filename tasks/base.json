@@ -54,15 +54,6 @@
                 "entryAirportIATA",
                 "bribery"
             ]
-        },
-        {
-            "name": "processUpOurplay", // 启动ourplay
-            "label": "$pi.task.processUpOurplay.name",
-            "entry": "processUpOurplay",
-            "default_check": true,
-            "description": "$pi.task.processUpOurplay.description",
-            "resource": ["ourplay"],
-            "controller": ["Adb"]
         }
     ]
 }
