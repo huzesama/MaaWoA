@@ -103,8 +103,12 @@
     "pipeline.restartApp.focus.Node.Action.Succeeded": "♻️Stop / start action succeeded",
     "pipeline.restartApp.focus.Node.Action.Failed": "⚠️Stop / start action failed",
     "desktop.pipeline.restartApp.focus": "🟡Skipping stop / start for non-Android/emulator controller",
-    "pi.resource.label.ourplay.name": "OurPlay",
-    "pi.task.processUpOurplay.name": "📱Launch ourplay",
-    "pi.task.processUpOurplay.description": "On Android, use this standalone task to elevate OurPlay to a privileged process. Some features in Universal Resources are unavailable in OurPlay.",
-    "ourplay.pipeline.restartApp.focus": "🟡Skipping stop / start for ourplay"
+    "ourplay.pi.resource.label.ourplay.name": "OurPlay",
+    "ourplay.pi.task.processUpOurplay.name": "📱Launch ourplay",
+    "ourplay.pi.task.processUpOurplay.description": "On Android, use this standalone task to elevate OurPlay to a privileged process. Some features in Universal Resources are unavailable in OurPlay.",
+    "ourplay.pipeline.restartApp.focus": "🟡Skipping stop / start for ourplay",
+    "ourplay.pi.task.option.ourplaySource.name": "OurPlay Installation Source",
+    "ourplay.pi.task.option.ourplaySource.description": "OurPlay downloaded from different sources may have different package names. If you are unsure of the package name, try the options one by one.",
+    "ourplay.pi.task.option.ourplaySource.official.name": "Official Website",
+    "ourplay.pi.task.option.ourplaySource.channel.name": "App Store"
 }
