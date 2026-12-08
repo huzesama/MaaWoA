@@ -875,13 +875,11 @@
             "type": "TemplateMatch",
             "param": {
                 "template": [
-                    // template受选项icingCompatible覆写
                     "航班类型-正在安排.png",
                     "航班类型-分配航线.png"
                 ],
                 "method": 10001,
                 "threshold": [
-                    // threshold受选项icingCompatible覆写
                     0.85,
                     0.7
                 ]
@@ -1568,140 +1566,6 @@
     },
     //
     ////------------------HandlingActionRequiring·StandSelectCard·END------------------
-    //
-    ////------------------HandlingActionRequiring·De-icingCompatible·BEGIN------------------
-    //
-    "__cstGetFilterDepartureButtonBox__": {
-        //缓存航班详细信息卡片
-        "recognition": {
-            "type": "Custom",
-            "param": {
-                "custom_recognition": "roiManager",
-                "custom_recognition_param": {
-                    "roi_name": "__FilterDepartureButton__",
-                    "model": "MaaWoA-widget.onnx",
-                    "expected": [
-                        "filterDeparturePressed",
-                        "filterDeparture"
-                    ],
-                    "threshold": 0.8
-                }
-            }
-        }
-    },
-    "__cstUpdateFilterDepartureButtonBox__": {
-        //更新缓存分配地勤卡片
-        "recognition": {
-            "type": "Custom",
-            "param": {
-                "custom_recognition": "roiManager",
-                "custom_recognition_param": {
-                    "roi_name": "__FilterDepartureButton__",
-                    "model": "MaaWoA-widget.onnx",
-                    "expected": [
-                        "filterDeparturePressed",
-                        "filterDeparture"
-                    ],
-                    "threshold": 0.85,
-                    "override": true
-                }
-            }
-        }
-    },
-    "__cmatchFilterButtonBox__": {
-        "recognition": {
-            "type": "ColorMatch",
-            "param": {
-                "roi": "__cstGetFilterDepartureButtonBox__",
-                "method": 40,
-                "lower": [
-                    [
-                        93,
-                        19,
-                        192
-                    ],
-                    [
-                        94,
-                        67,
-                        90
-                    ]
-                ],
-                "upper": [
-                    [
-                        115,
-                        41,
-                        214
-                    ],
-                    [
-                        116,
-                        89,
-                        112
-                    ]
-                ],
-                "connected": true,
-                "count": 445
-            }
-        }
-    },
-    "__cstRelocateFilterButtonBox__": {
-        "recognition": {
-            "type": "Custom",
-            "param": {
-                "custom_recognition": "rectOffset",
-                "custom_recognition_param": {
-                    "node_name": "__cmatchFilterButtonBox__",
-                    "offset": [
-                        "-w/4",
-                        "-h/4",
-                        "-3*w/4-x+W",
-                        "-h/2"
-                    ]
-                }
-            }
-        }
-    },
-    "__cmatchFilterButtonBox2__": {
-        "recognition": {
-            "type": "ColorMatch",
-            "param": {
-                "roi": "__cstRelocateFilterButtonBox__",
-                "method": 40,
-                "lower": [[
-                        93,
-                        13,
-                        222
-                    ]],
-                "upper": [[
-                        115,
-                        35,
-                        244
-                    ]],
-                "connected": false,
-                "count": 298
-            }
-        }
-    },
-    "__tmatchActionRequireDepartureType__": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": "__cmatchActionRequireInReverse__",
-                "roi_offset": [
-                    -5,
-                    -5,
-                    10,
-                    35
-                ],
-                "template": [
-                    "航班类型-离场.png"
-                ],
-                "method": 10001,
-                "threshold": 0.8
-            }
-        }
-    },
-    //
-    ////------------------HandlingActionRequiring·De-icingCompatible·END------------------
     //
     "__cmatchYellowButton_inUpgradeCard__": {
         "recognition": {

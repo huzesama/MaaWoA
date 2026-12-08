@@ -95,7 +95,6 @@
         "next": [
             "[JumpBack]actionRequiringSelect",
             "actionRequiringSelectDeparture",
-            "conditionNoneDeparture",
             "actionRequireSelectBribeType",
             "entryDocker",
             "finishWithDelay"

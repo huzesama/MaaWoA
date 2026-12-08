@@ -85,7 +85,6 @@
         "recognition": {
             "type": "NeuralNetworkDetect",
             "param": {
-                // expected受选项de-icingCompatible覆写
                 "expected": "filterDeparturePressed",
                 "model": "MaaWoA-widget.onnx"
             }

@@ -54,8 +54,6 @@
     "pi.task.option.acceptDailyUniqueContractsType.dailyUniqueContractsHandleThreshold.dailyUniqueContractsLower.description": "When the number of unique arrival contracts drops to this value, processing will stop.",
     "pi.task.option.entryAirportIATA.name": "🎯Airport IATA",
     "pi.task.option.entryAirportIATA.description": "The IATA code of the airport to automatically enter after launching the game. Note: If already inside an airport when the task starts, it will not switch to the target airport.",
-    "pi.task.option.de-icingCompatible.name": "❄ De-icing Compatibility (Auto Tower)",
-    "pi.task.option.de-icingCompatible.description": "Enabling this will change the execution flow of some pipeline branches, and the overall recognition interval may become longer. Enable it as needed if timing is sensitive.",
     "pi.task.option.freezeCheck.name": "Freeze Detection (currently unavailable)",
     "pi.task.option.freezeCheck.description": "Automatically restart the game when a frozen screen is detected. Please configure 'Airport IATA' before enabling this.",
     "pi.preset.onlyDaily.name": "Daily Only",

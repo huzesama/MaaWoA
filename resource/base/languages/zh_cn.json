@@ -54,8 +54,6 @@
     "pi.task.option.acceptDailyUniqueContractsType.dailyUniqueContractsHandleThreshold.dailyUniqueContractsLower.description": "特殊入港合同的数量降至这个值时，停止处理特殊入港合同。",
     "pi.task.option.entryAirportIATA.name": "🎯机场IATA",
     "pi.task.option.entryAirportIATA.description": "启动游戏后自动进入机场的机场IATA。注意：任务启动时已经处于机场内时不会切换至目标机场。",
-    "pi.task.option.de-icingCompatible.name": "❄除冰兼容(自动塔台)",
-    "pi.task.option.de-icingCompatible.description": "启用后将改变部分流水线分支的运行流程，整体识别间隔可能会变长。对时间敏感可按需开启。",
     "pi.task.option.freezeCheck.name": "卡死检测(暂不可用)",
     "pi.task.option.freezeCheck.description": "检测画面卡死时自动重启游戏，启用前先配置“机场IATA”。",
     "pi.preset.onlyDaily.name": "每日领取",
