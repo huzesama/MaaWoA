@@ -37,10 +37,9 @@ class crewUsedCompare(CustomRecognition):
                         "__crewUsedCompareOCR__": {
                             "recognition": "OCR",
                             "roi": "locateCrewUsedBox",
-                            "replace": ["\\|", "/"],
-                            "color_filter": "textBinarization",
-                            "order_by": "Vertical",
-                            "index": -1,
+                            "expected": ["(\\d+)/(\\d+)"],
+                            "replace": [["\\|", "/"], ["\\(", ""], ["\\)", ""]],
+                            "order_by": "Length",
                         }
                     },
                 )

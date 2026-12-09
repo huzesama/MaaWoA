@@ -82,8 +82,7 @@
                 "roi": "detectAirport_infoTitle",
                 "expected": [
                     "(?i)INN" //通过interface option机场IATA覆写
-                ],
-                "color_filter": "textBinarization"
+                ]
             }
         },
         "next": [
