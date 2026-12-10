@@ -107,7 +107,7 @@
             "version": ""
         },
         "mxu": {
-            "channel": "stable",
+            "channel": "beta",
             "enabled": true,
             "version": ""
         }
