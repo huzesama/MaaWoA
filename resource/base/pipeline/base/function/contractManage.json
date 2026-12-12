@@ -121,6 +121,9 @@
     //------------------CLAIM ONE OFFER·BEGIN------------------
     //---------------------------------------------------------
     "contractClaimBranch": {
+        "anchor": {
+            "__anchor.YellowButtonByROI__": "__detectUPContracts__"
+        },
         "next": [
             "[JumpBack]claimOneContractOffers",
             "detectContractAcceptConfirmCard",
