@@ -59,16 +59,6 @@
                                 "dailyUniqueContract.detectEntryAirportPage",
                                 "finishWithDelay"
                             ]
-                        },
-                        "detectFilterUniqueButton": {
-                            //更改为筛选特殊入港航班
-                            "recognition": {
-                                "type": "NeuralNetworkDetect",
-                                "param": {
-                                    "expected": "filterUnique",
-                                    "model": "MaaWoA-widget.onnx"
-                                }
-                            }
                         }
                     }
                 }
