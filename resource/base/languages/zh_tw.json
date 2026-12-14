@@ -94,6 +94,7 @@
     "pipeline.handlingContractUpgradeCard.focus.Node.Recognition.Succeeded": "📈可用的合約升級（或延續） -> 升級（或延續）合約",
     "pipeline.extendTower.focus.Node.Recognition.Succeeded": "📡塔台處於關閉或即將關閉狀態、且航班事件數量不為 0，符合使用（延續）塔台條件。",
     "pipeline.exitTowerPage.focus.Node.Recognition.Succeeded": "📡塔台延續完成",
+    "pipeline.detectContractAcceptConfirmCard.focus.Node.Recognition.Succeeded": "📰接收一次🟦好友合約／🟨特殊入港合約",
     "pipeline.checkUpgradeCard.Node.Recognition.Succeeded": "📈重新操作一份遺落升級（或延續）的合約",
     "pipeline.popErrorCard.Node.Recognition.Succeeded": "🪟確認一個錯誤彈出視窗",
     "pipeline.checkBack.Node.Recognition.Succeeded": "🔍發現一個返回按鈕",

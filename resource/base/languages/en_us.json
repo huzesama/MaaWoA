@@ -94,6 +94,7 @@
     "pipeline.handlingContractUpgradeCard.focus.Node.Recognition.Succeeded": "📈Available contract upgrade (or extension) -> Upgrade (or extend) contract",
     "pipeline.extendTower.focus.Node.Recognition.Succeeded": "📡The Tower is closed or about to close, and the number of flight events is not 0, meeting the conditions to use (extend) the Tower.",
     "pipeline.exitTowerPage.focus.Node.Recognition.Succeeded": "📡Tower extension completed",
+    "pipeline.detectContractAcceptConfirmCard.focus.Node.Recognition.Succeeded": "📰Received one 🟦 friend contract / 🟨 special arrival contract",
     "pipeline.checkUpgradeCard.Node.Recognition.Succeeded": "📈Re-operating a missed contract upgrade (or extension)",
     "pipeline.popErrorCard.Node.Recognition.Succeeded": "🪟Confirming an error popup",
     "pipeline.checkBack.Node.Recognition.Succeeded": "🔍Found a back button",

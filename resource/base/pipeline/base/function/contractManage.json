@@ -169,7 +169,17 @@
         },
         "next": [
             "acceptContractOfferConfirm"
-        ]
+        ],
+        "focus": {
+            "Node.Recognition.Succeeded": {
+                "content": "$pipeline.detectContractAcceptConfirmCard.focus.Node.Recognition.Succeeded",
+                "display": [
+                    "log",
+                    "toast",
+                    "notification"
+                ]
+            }
+        }
     },
     "acceptContractOfferConfirm": {
         //点击确认
