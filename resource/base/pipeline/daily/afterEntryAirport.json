@@ -93,6 +93,7 @@
             }
         },
         "next": [
+            "[JumpBack]locateAirlineCardList", // max_hit=1
             "[JumpBack]actionRequiringSelect",
             "actionRequiringSelectDeparture",
             "actionRequireSelectBribeType",

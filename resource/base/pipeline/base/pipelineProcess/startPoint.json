@@ -33,7 +33,6 @@
         "next": [
             "[JumpBack]locateCrewUsedBox", // max_hit=1
             "[JumpBack]locateMenuButton", // max_hit=1
-            "[JumpBack]locateAirlineCardList", // max_hit=1
             "startLoopAction"
         ] // next列表由选项acceptDailyUniqueContractsType覆写
     },
