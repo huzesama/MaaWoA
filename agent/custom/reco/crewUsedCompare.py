@@ -5,7 +5,7 @@ from utils.logger import logger
 from utils.params import parse_params
 
 # 模块级变量
-_last_ocr_crew_used: str = "???/???"
+_last_ocr_crew_used: str = "?/?"
 _skip_compare: bool = False
 
 
@@ -24,7 +24,7 @@ class crewUsedCompare(CustomRecognition):
             logger.error("crewUsedCompare: {}", error)
             param = {}
         update_cache = param.get("update_cache", True)
-        _return_box_ = (0, 0, 0, 0)
+        _return_box_ = None
         current_ocr_crew_used = ""
         key_type = "text"
 
@@ -46,13 +46,9 @@ class crewUsedCompare(CustomRecognition):
 
                 if reco_detail and reco_detail.hit:
                     current_ocr_crew_used = getattr(reco_detail.best_result, "text", "?/?")
-
-                # 对比本次与上一次 OCR 内容
-                if current_ocr_crew_used == _last_ocr_crew_used:
-                    _return_box_ = None
-                else:
-                    _skip_compare = True
-                    _return_box_ = reco_detail.box if reco_detail and reco_detail.hit else (0, 0, 1, 1)
+                    if current_ocr_crew_used != _last_ocr_crew_used:
+                        _skip_compare = True
+                        _return_box_ = reco_detail.box if reco_detail and reco_detail.hit else (0, 0, 1, 1)
             else:
                 key_type = "reco"
                 current_ocr_crew_used = "skip"
