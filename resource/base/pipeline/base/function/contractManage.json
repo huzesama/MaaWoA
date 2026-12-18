@@ -198,6 +198,9 @@
             -10,
             -10
         ],
+        "anchor": {
+            "__anchor.YellowButtonByROI__": "__detectUPContracts__"
+        },
         "next": [
             "[JumpBack]detectLoadingShortOnce",
             "finishNode"
