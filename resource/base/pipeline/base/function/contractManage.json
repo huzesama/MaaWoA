@@ -95,7 +95,9 @@
             "type": "And",
             "param": {
                 "all_of": [
-                    "__cmatchYellowButtonNoROI__"
+                    "__cmatchYellowButtonNoROI__",
+                    "__cmatchContractActionRequireBackgroundPress__",
+                    "__cmatchContractActionRequireForegroundPress__"
                 ]
             }
         },
