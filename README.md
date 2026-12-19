@@ -49,7 +49,7 @@ MaaWoA绝赞开发中 🎉……
 
 ## 🎨 GUI
 
-- MXU、MFAA  MFAAvalonia ) 为两种不同样式的可视化界面，提供的基础功能一致，有些许细微的功能差异
+- MXU、MFAA ( MFAAvalonia ) 为两种不同样式的可视化界面，提供的基础功能一致，有些许细微的功能差异
 - MaaFwApp 为 Android 端的可视化界面
 
 ## 💖 贡献者
