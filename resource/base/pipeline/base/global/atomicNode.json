@@ -917,10 +917,10 @@
                     "full_reco": true,
                     "batch": true,
                     "exclude_roi_offset": [
-                        0,
-                        0,
-                        0,
-                        0
+                        -3,
+                        -3,
+                        6,
+                        6
                     ],
                     "contains": false
                 }
@@ -939,10 +939,10 @@
                     "full_reco": true,
                     "batch": true,
                     "exclude_roi_offset": [
-                        0,
-                        0,
-                        0,
-                        0
+                        -3,
+                        -3,
+                        6,
+                        6
                     ],
                     "contains": false
                 }
