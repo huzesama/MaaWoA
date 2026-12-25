@@ -24,8 +24,8 @@ class InverseDiffRecognition(CustomRecognition):
             "batch":                false       // 可选，默认false
                                                 // true  : 一次全图识别 + 包含判定
                                                 // false : 逐 filter 框 ROI 识别
-            "exclude_roi_offset":   [0,0,0,0],  // 可选，默认[0,0,0,0]，适用于batch: true时
-            "contains":             true,       // 可选，默认true
+            "exclude_roi_offset":   [0,0,0,0],  // 可选，默认[0,0,0,0]
+            "contains":             true,       // 可选，默认true，适用于batch: true时
                                                 // true  : 完全在扩展区域内（严格）
                                                 // false : 部分重叠甚至反向包含（宽松）
 
@@ -102,28 +102,37 @@ class InverseDiffRecognition(CustomRecognition):
             x, y, w, h = (int(v) for v in box)
             return [x + offset[0], y + offset[1], w + offset[2], h + offset[3]]
 
+        contains: bool = bool(param.get("contains", True))
+
         if batch:
-            # 方式 B：一次全图识别 + 包含判定
+            # 方式 B：一次识别 + 包含/重叠判定
+            ex_reco: RecognitionDetail | None
 
-            # 1. 每个 filter 框独立加 offset，得到各自的"排除区域"
-            zones: list[list[int]] = [expand(r.box) for r in filter_results]
+            if contains:
+                # 包含判定：要找的框必须完全落在 zone 内，所以搜索区域取 union 足够
+                # 1. 先对原始 filter 框求并集
+                union = [
+                    min(int(r.box[0]) for r in filter_results),
+                    min(int(r.box[1]) for r in filter_results),
+                    max(int(r.box[0]) + int(r.box[2]) for r in filter_results),
+                    max(int(r.box[1]) + int(r.box[3]) for r in filter_results),
+                ]
+                union[2] -= union[0]
+                union[3] -= union[1]
 
-            # 2. 对扩展后的区域求并集，作为一次识别的 ROI
-            union = [
-                min(z[0] for z in zones),
-                min(z[1] for z in zones),
-                max(z[0] + z[2] for z in zones),
-                max(z[1] + z[3] for z in zones),
-            ]
-            union[2] -= union[0]
-            union[3] -= union[1]
-            # logger.info("batch roi {}", union)
+                # 2. 再对并集做一次 offset 扩展（等价于逐框扩展后求并集，但只算一次）
+                union = expand(union)
+                # logger.info("batch roi {}", union)
 
-            ex_reco: RecognitionDetail | None = context.run_recognition(
-                exclude_node,
-                argv.image,
-                pipeline_override={exclude_node: {"roi": union}},
-            )
+                ex_reco = context.run_recognition(
+                    exclude_node,
+                    argv.image,
+                    pipeline_override={exclude_node: {"roi": union}},
+                )
+            else:
+                # 宽松重叠：模板可能伸出 zone 边界。TemplateMatch 只匹配完全落在 ROI
+                # 内的模板，ROI 限制会识别不到这些框 —— 所以必须全图识别。
+                ex_reco = context.run_recognition(exclude_node, argv.image)
             if ex_reco is None:
                 return self._fail(
                     "exclude_node_failed",
@@ -135,7 +144,6 @@ class InverseDiffRecognition(CustomRecognition):
                 ex_boxes = [ex_reco.box]  # DirectHit 等无 filtered 的算法兜底
 
             def intersects_or_contains(outer: RectType, inner: RectType) -> bool:
-                contains: bool = bool(param.get("contains", True))
                 if contains:
                     ox, oy, ow, oh = (int(v) for v in outer)
                     ix, iy, iw, ih = (int(v) for v in inner)
@@ -145,7 +153,8 @@ class InverseDiffRecognition(CustomRecognition):
                     bx, by, bw, bh = (int(v) for v in inner)
                     return ax < bx + bw and bx < ax + aw and ay < by + bh and by < ay + ah
 
-            for res, zone in zip(filter_results, zones, strict=False):
+            for res in filter_results:
+                zone = expand(res.box)
                 if any(intersects_or_contains(zone, eb) for eb in ex_boxes):
                     excluded_count += 1
                 else:
