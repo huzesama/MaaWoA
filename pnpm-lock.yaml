@@ -202,28 +202,28 @@ packages:
   '@actions/io@3.0.2':
     resolution: {integrity: sha512-nRBchcMM+QK1pdjO7/idu86rbJI5YHUKCvKs0KxnSYbVe3F51UfGxuZX4Qy/fWlp6l7gWFwIkrOzN+oUK03kfw==}
 
-  '@augment-vir/assert@32.6.1':
-    resolution: {integrity: sha512-f+MqDN5ADg5XnnoEJEqaLGCRK+NYv+28opvflC6gc9v98VB130IeHed1+Cgx3mSoHWKwIe1E+jYqAEN8Uu6NPQ==}
+  '@augment-vir/assert@32.10.0':
+    resolution: {integrity: sha512-TQrHae1GUz0PuqEIaqRjVqQmhqSFJGOdplPmh/KbWfmhgxE6Go4EJhqmIjIX1XTpIJRyAmHavG9HIaUSeO52yQ==}
     engines: {node: '>=22'}
 
-  '@augment-vir/common@32.6.1':
-    resolution: {integrity: sha512-+hHsgb0Ln+198y0BJXjjYRH9xBIkfDgpWpFEg43DbUqH2D1Bcsr0GyiH5yuE9TLuJRNv0gPH9Qoj63ddNn/Zwg==}
+  '@augment-vir/common@32.10.0':
+    resolution: {integrity: sha512-fOI/546Cz0WS0wuSoBUHw1f2YyaT8qg8c23E2c6J359OfW99/S/3tWKOiCX5CJHRZasqlDWXATPpd4l5D1W8bg==}
     engines: {node: '>=22'}
 
-  '@augment-vir/core@32.6.1':
-    resolution: {integrity: sha512-csH6CDHzvFP4buBeeqa6IGypwDFSipuJ0182RZDVojhulPMnjwpdLSjdmeavkLx/Gsy4NKaGBgXAWPohshvyLw==}
+  '@augment-vir/core@32.10.0':
+    resolution: {integrity: sha512-cuH2kWh3Bf0WI8uKgUCxpJZkWJnCpJ7dBs43n1manxz27fmcwA23kOb9UNbDOb+CbU/mrUQK2ifLWrCI/uem4Q==}
     engines: {node: '>=22'}
 
-  '@babel/helper-string-parser@7.29.17':
-    resolution: {integrity: sha512-iY5lvqFhfgMXp4o4zWads4NvQZXizBxzCoADPOgFMcMwk1XefAdBJbc9i1y94aflY57lokjOjRTa3AOOW9R7BQ==}
+  '@babel/helper-string-parser@7.29.20':
+    resolution: {integrity: sha512-sPRQqeKNPZPktD7DhGmytVyH0Ay2SSAMww5db18ElaHSYjeQAJU6sDteBQSNRK9lJyOMPReVD5AzsFDAE2vhew==}
     engines: {node: '>=6.9.0'}
 
-  '@babel/helper-validator-identifier@7.29.17':
-    resolution: {integrity: sha512-AG+olLB+teKhkQ2WYJeaZqJwNLjtWTz1waQIP/tEYITzVzpdHLP7IXx2c/bH2JTsNCgvWlkqdCv91xcb8lul8Q==}
+  '@babel/helper-validator-identifier@7.29.20':
+    resolution: {integrity: sha512-k1kpe/n+l8pQW3pgxjRZQbnesfk1DSQpVV7pQ98VEe0EtK4LD79cFg576z6epzA/5WsKv5Gm866TD2tkH2+kvA==}
     engines: {node: '>=6.9.0'}
 
-  '@babel/types@7.29.17':
-    resolution: {integrity: sha512-kzo3lZUbI0gARA4QvhmOTH/aws2SrZ880ECQRIjPPSrdfBM0bZCkj1U7UN2fB0GNeXayqCiLVXa2+1jAhn377Q==}
+  '@babel/types@7.29.20':
+    resolution: {integrity: sha512-Ba/6lOf3owPUZdMZL2e28M8VRCJ9MTC8Kni0sIdTAneihvp+frPRIuVDBMktmpx2Wpk74ZH7OYQ+SZq+KN58Kg==}
     engines: {node: '>=6.9.0'}
 
   '@date-vir/duration@9.4.1':
@@ -252,8 +252,8 @@ packages:
   '@nekosu/simple-parser@1.0.0':
     resolution: {integrity: sha512-Jf3tGs3/0D8XJtjRguInFh8ofGdCk6PcDK2V7HEZTXA4RN/9kk527I6pAX4zqPEUU8ISNu8dCR9F+KAn1U6tdg==}
 
-  '@noble/hashes@2.4.0':
-    resolution: {integrity: sha512-X5XaVWZIBCT7HHZGm5I7ZQXDwLG+bGXuSrMQAW+7Zvl87h1kmc1ZB1VSRJcpUfoUrGQp4Fkoxm5kZ+Ms+aW+eA==}
+  '@noble/hashes@2.5.1':
+    resolution: {integrity: sha512-mhnBGOEFngMqupzVZ3fN0kiDrb5SMM9mXnG3FE4FlUSR+wRlaUr1P5GGvTc7aaiZfW5ZtDwPMILuy7IyNpIE4g==}
     engines: {node: '>= 20.19.0'}
 
   '@paralleldrive/cuid2@3.3.0':
@@ -296,8 +296,8 @@ packages:
     resolution: {integrity: sha512-h5k/5U50IJJFpzfL6nO9jaaumfjO/f2NjK/oYB2Djzm4p9L+3T9qWpZqZ2hAbLPuuYq9wrU08WQyBTL5GbPk5Q==}
     engines: {node: '>=6'}
 
-  deepcopy-esm@2.1.2:
-    resolution: {integrity: sha512-iOrQr2AZDcKi5jenwiidK96Ivvn2uHqU1g25qmfs3MbgOUlXPNRbMtHDwTx+U83tD6z+PeYhZzvsPiOqVh20IA==}
+  deepcopy-esm@2.1.3:
+    resolution: {integrity: sha512-XMUHVx6qSXVhW5HeYmgH+gz5TFML16fBT12c2lyglVaC8RTL1Tac2NVGfpAlJE8O0ROQN5YmDX34aHNZeIzxhg==}
     engines: {node: '>=22'}
 
   diff@9.0.0:
@@ -317,8 +317,8 @@ packages:
   fast-uri@3.1.9:
     resolution: {integrity: sha512-hS/0Wt3Ya043oKXs0sIxrMpKQITXhMLIrVAKKXi4gozGC9v7YRWVnXIZzjNPTO02M9BdxLCWqK1yRXgNziVyJQ==}
 
-  graceful-fs@4.2.11:
-    resolution: {integrity: sha512-RbJ5/jmFcNNCcDV5o9eTnBLJ/HszWV0P73bc+Ff4nS/rJj+YaS6IGyiOL0VoBYX+l1Wrl3k63h/KrH+nhJ0XvQ==}
+  graceful-fs@4.2.12:
+    resolution: {integrity: sha512-iuyGF2E4oafQfPsRrG2wtY2ILupMhvtdrhzrxB+0VcjsPpSPttpfYdjnGFGsTi5MaJFjI1jOKHPQ6UTbTj9TAw==}
 
   jiti@2.7.0:
     resolution: {integrity: sha512-AC/7JofJvZGrrneWNaEnJeOLUx+JlGt7tNa0wZiRPT4MY1wmfKjt2+6O2p2uz2+skll8OZZmJMNqeke7kKbNgQ==}
@@ -369,8 +369,8 @@ packages:
     resolution: {integrity: sha512-9LkiTwjUh6rT555DtE9rTX+BKByPfrMzEAtnlEtdEwr3Nkffwiihqe2bWADg+OQRjt9gl6ICdmB/ZFDCGAtSow==}
     engines: {node: '>= 4'}
 
-  semver@7.8.5:
-    resolution: {integrity: sha512-Y7/KDsb8LjooZpwaqGyulO6DQlksgCncchHGk+sZIY4SBvUocMBEFH5Ur1fI4dV+Jvl0w6cjvucaIi40puRioA==}
+  semver@7.8.6:
+    resolution: {integrity: sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -381,8 +381,8 @@ packages:
     resolution: {integrity: sha512-yEFYrVhod+hdNyx7g5Bnkkb0G6si8HJurOoOEgC8B/O0uXLHlaey/65KRv6cuWBNhBgHKAROVpc7QyYqE5gFng==}
     engines: {node: '>=20'}
 
-  tar@8.1.8:
-    resolution: {integrity: sha512-VXHSeNtzzt82VTI7WeGKcCtH1KiYYYcGk6aghfJpVlIlqxzM6TV9oI7cgJede3gEOkUMDHXBQZ8vnvr7ztvSLw==}
+  tar@8.2.0:
+    resolution: {integrity: sha512-vxGfN5kBxjZVoLlDE+kbbPdhK1rwJNuY4mnltxJwXEaaxm4lxL6NfAmPdZtfPfSFnzfx61PRypIhthZrjI+U8g==}
     engines: {node: '>=22'}
 
   tunnel@0.0.6:
@@ -397,8 +397,8 @@ packages:
     resolution: {integrity: sha512-ZaBVgXjCvCxlK2Ct89CF3/rgkTy6Hk5PxWMbSbmrviinx1J/YhyvuSc6Ko4SKnY3XeePffq83nCFPR9Y9Os17g==}
     engines: {node: '>=22'}
 
-  undici@6.29.1:
-    resolution: {integrity: sha512-EvRlUt/QqAEvXdQeRMYUfwOQsfzpDztykrG2owGEE/rBOBoYv9uF39ZzsNDh4lTFHhTr2XOZjKkYgueD12ZmGA==}
+  undici@6.29.2:
+    resolution: {integrity: sha512-C+UmjyhIX6k9Mtr3VtxoPU6FmxV44MSEX/y/TSJG67OkAAYdrCUyBf9V9WGGejinKm/x3vj9CYCTmF5NV0cq2w==}
     engines: {node: '>=18.17'}
 
   undici@7.30.5:
@@ -422,47 +422,47 @@ snapshots:
   '@actions/http-client@4.0.1':
     dependencies:
       tunnel: 0.0.6
-      undici: 6.29.1
+      undici: 6.29.2
 
   '@actions/io@3.0.2': {}
 
-  '@augment-vir/assert@32.6.1':
+  '@augment-vir/assert@32.10.0':
     dependencies:
-      '@augment-vir/core': 32.6.1
+      '@augment-vir/core': 32.10.0
       '@date-vir/duration': 9.4.1
       deep-eql: 5.0.2
       expect-type: 1.4.0
 
-  '@augment-vir/common@32.6.1':
+  '@augment-vir/common@32.10.0':
     dependencies:
-      '@augment-vir/assert': 32.6.1
-      '@augment-vir/core': 32.6.1
+      '@augment-vir/assert': 32.10.0
+      '@augment-vir/core': 32.10.0
       '@date-vir/duration': 9.4.1
       '@paralleldrive/cuid2': 3.3.0
       ansi-styles: 7.0.0
-      deepcopy-esm: 2.1.2
+      deepcopy-esm: 2.1.3
       json5: 2.2.3
       typed-event-target: 4.3.4
 
-  '@augment-vir/core@32.6.1':
+  '@augment-vir/core@32.10.0':
     dependencies:
       '@date-vir/duration': 9.4.1
       browser-or-node: 3.0.0
       diff: 9.0.0
       json5: 2.2.3
 
-  '@babel/helper-string-parser@7.29.17': {}
+  '@babel/helper-string-parser@7.29.20': {}
 
-  '@babel/helper-validator-identifier@7.29.17': {}
+  '@babel/helper-validator-identifier@7.29.20': {}
 
-  '@babel/types@7.29.17':
+  '@babel/types@7.29.20':
     dependencies:
-      '@babel/helper-string-parser': 7.29.17
-      '@babel/helper-validator-identifier': 7.29.17
+      '@babel/helper-string-parser': 7.29.20
+      '@babel/helper-validator-identifier': 7.29.20
 
   '@date-vir/duration@9.4.1':
     dependencies:
-      '@augment-vir/assert': 32.6.1
+      '@augment-vir/assert': 32.10.0
       '@types/luxon': 3.7.6
       luxon: 3.7.2
       type-fest: 5.10.0
@@ -494,21 +494,21 @@ snapshots:
   '@nekosu/maa-version-manager@2.0.0':
     dependencies:
       proper-lockfile: 4.1.2
-      semver: 7.8.5
-      tar: 8.1.8
+      semver: 7.8.6
+      tar: 8.2.0
       undici: 7.30.5
 
   '@nekosu/prettier-plugin-maafw-sort@1.3.0':
     dependencies:
-      '@babel/types': 7.29.17
+      '@babel/types': 7.29.20
 
   '@nekosu/simple-parser@1.0.0': {}
 
-  '@noble/hashes@2.4.0': {}
+  '@noble/hashes@2.5.1': {}
 
   '@paralleldrive/cuid2@3.3.0':
     dependencies:
-      '@noble/hashes': 2.4.0
+      '@noble/hashes': 2.5.1
       bignumber.js: 9.3.1
       error-causes: 3.0.2
 
@@ -539,7 +539,7 @@ snapshots:
 
   deep-eql@5.0.2: {}
 
-  deepcopy-esm@2.1.2: {}
+  deepcopy-esm@2.1.3: {}
 
   diff@9.0.0: {}
 
@@ -551,7 +551,7 @@ snapshots:
 
   fast-uri@3.1.9: {}
 
-  graceful-fs@4.2.11: {}
+  graceful-fs@4.2.12: {}
 
   jiti@2.7.0: {}
 
@@ -565,8 +565,8 @@ snapshots:
 
   prettier-plugin-multiline-arrays@4.1.11(prettier@3.9.8):
     dependencies:
-      '@augment-vir/assert': 32.6.1
-      '@augment-vir/common': 32.6.1
+      '@augment-vir/assert': 32.10.0
+      '@augment-vir/common': 32.10.0
       prettier: 3.9.8
       proxy-vir: 2.0.4
 
@@ -574,14 +574,14 @@ snapshots:
 
   proper-lockfile@4.1.2:
     dependencies:
-      graceful-fs: 4.2.11
+      graceful-fs: 4.2.12
       retry: 0.12.0
       signal-exit: 3.0.7
 
   proxy-vir@2.0.4:
     dependencies:
-      '@augment-vir/assert': 32.6.1
-      '@augment-vir/common': 32.6.1
+      '@augment-vir/assert': 32.10.0
+      '@augment-vir/common': 32.10.0
 
   readdirp@5.1.1: {}
 
@@ -589,13 +589,13 @@ snapshots:
 
   retry@0.12.0: {}
 
-  semver@7.8.5: {}
+  semver@7.8.6: {}
 
   signal-exit@3.0.7: {}
 
   tagged-tag@1.0.0: {}
 
-  tar@8.1.8: {}
+  tar@8.2.0: {}
 
   tunnel@0.0.6: {}
 
@@ -605,10 +605,10 @@ snapshots:
 
   typed-event-target@4.3.4:
     dependencies:
-      '@augment-vir/assert': 32.6.1
-      '@augment-vir/common': 32.6.1
+      '@augment-vir/assert': 32.10.0
+      '@augment-vir/common': 32.10.0
 
-  undici@6.29.1: {}
+  undici@6.29.2: {}
 
   undici@7.30.5: {}
 
