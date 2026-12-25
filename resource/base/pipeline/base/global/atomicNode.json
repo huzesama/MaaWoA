@@ -1280,6 +1280,12 @@
             "type": "ColorMatch",
             "param": {
                 "roi": "__cstReverseHandlingLimitUnknowTop__",
+                "roi_offset": [
+                    -1,
+                    -2,
+                    1,
+                    2
+                ],
                 "method": 40,
                 "lower": [
                     84,
