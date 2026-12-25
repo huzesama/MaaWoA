@@ -900,7 +900,7 @@
                 "threshold": [
                     0.85,
                     0.7,
-                    0.7
+                    0.62
                 ]
             }
         }
@@ -917,12 +917,12 @@
                     "full_reco": true,
                     "batch": true,
                     "exclude_roi_offset": [
-                        0,
-                        0,
-                        0,
-                        0
+                        -3,
+                        -3,
+                        6,
+                        6
                     ],
-                    "contains": false
+                    "contains": true
                 }
             }
         }
@@ -939,12 +939,12 @@
                     "full_reco": true,
                     "batch": true,
                     "exclude_roi_offset": [
-                        0,
-                        0,
-                        0,
-                        0
+                        -3,
+                        -3,
+                        6,
+                        6
                     ],
-                    "contains": false
+                    "contains": true
                 }
             }
         }
@@ -1280,6 +1280,12 @@
             "type": "ColorMatch",
             "param": {
                 "roi": "__cstReverseHandlingLimitUnknowTop__",
+                "roi_offset": [
+                    -1,
+                    -2,
+                    1,
+                    2
+                ],
                 "method": 40,
                 "lower": [
                     84,

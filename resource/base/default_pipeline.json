@@ -3,5 +3,9 @@
         "on_error": [
             "detectPage"
         ]
+    },
+    "NeuralNetworkDetect": {
+        "recognition": "NeuralNetworkDetect",
+        "threshold": 0.678
     }
 }
