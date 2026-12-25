@@ -24,10 +24,10 @@ class InverseDiffRecognition(CustomRecognition):
             "batch":                false       // 可选，默认false
                                                 // true  : 一次全图识别 + 包含判定
                                                 // false : 逐 filter 框 ROI 识别
-            "exclude_roi_offset":   [0,0,0,0],  // 可选，默认[0,0,0,0]
             "contains":             true,       // 可选，默认true，适用于batch: true时
                                                 // true  : 完全在扩展区域内（严格）
                                                 // false : 部分重叠甚至反向包含（宽松）
+            "exclude_roi_offset":   [0,0,0,0],  // 可选，默认[0,0,0,0]，适用于contains: true时
 
         }
 
