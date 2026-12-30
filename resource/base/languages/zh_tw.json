@@ -71,8 +71,6 @@
     "pipeline.detectAitportListEnd.focus.recognition.Succeeded": "🟨沒有發現待領取特殊入港合約的機場",
     "pipeline.entryHandleUnique.focus.recognition.Succeeded": "🟨🔺超過設定閾值，開始處理合約。",
     "pipeline.detectEntryAirportPage.focus.recognition.Succeeded": "🟨🔻退出當前機場",
-    "pipeline.detectFilter.focus.action.Starting": "🔽展開篩選器，並檢查篩選器...",
-    "pipeline.detectFilterActionRequiringButton.focus.action.Starting": "🗳️篩選行動事件...",
     "pipeline.function.process.page2page.focus.Node.NextList.Starting": "🔁切換頁面",
     "pipeline.function.process.page2page.focus.Node.NextList.Failed": "⌛切換頁面過程辨識逾時，重新定位所在頁面",
     "pipeline.function.disappearing.homePage.focus.Node.NextList.Starting": "📅前置頁面：首頁",

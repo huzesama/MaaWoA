@@ -1,0 +1,21 @@
+{
+    "detectFilter": {
+        //默认打开过滤器
+        "recognition": {
+            "type": "And",
+            "param": {
+                "all_of": [
+                    "__classifyEntryAirportPage__",
+                    "__findMenu__",
+                    "__detectDefaultAirlineCardListFilterSet__"
+                ],
+                "box_index": 2
+            }
+        },
+        "action": "Click",
+        "next": [
+            "detectFilter",
+            "finishNode"
+        ]
+    }
+}

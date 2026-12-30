@@ -1,0 +1,21 @@
+{
+    "__detectDefaultAirlineCardListFilterSet__": {
+        "recognition": {
+            "type": "NeuralNetworkDetect",
+            "param": {
+                // expected受选项enableTower覆写
+                "expected": [
+                    "filterActionRequire",
+                    "filterArrivalPressed",
+                    "filterAirplaneOnAirportPressed",
+                    "filterDeparturePressed",
+                    "filterFavoritePressed",
+                    "filterUniquePressed"
+                ],
+                "model": "MaaWoA-widget.onnx",
+                "order_by": "Vertical",
+                "index": -1
+            }
+        }
+    }
+}

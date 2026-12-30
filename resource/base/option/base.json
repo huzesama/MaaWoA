@@ -63,9 +63,15 @@
                             //主要更改enabled
                             "enabled": true
                         },
-                        "detectFilterAirplaneOnAirportButton": {
-                            //主要更改expected
-                            "expected": "filterAirplaneOnAirport"
+                        "__detectDefaultAirlineCardListFilterSet__": {
+                            "expected": [
+                                "filterActionRequire",
+                                "filterArrivalPressed",
+                                "filterAirplaneOnAirport",
+                                "filterDeparturePressed",
+                                "filterFavoritePressed",
+                                "filterUniquePressed"
+                            ]
                         }
                     }
                 },

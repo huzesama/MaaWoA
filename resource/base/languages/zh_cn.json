@@ -71,8 +71,6 @@
     "pipeline.detectAitportListEnd.focus.recognition.Succeeded": "🟨没有发现待领取特殊入港合同的机场",
     "pipeline.entryHandleUnique.focus.recognition.Succeeded": "🟨🔺超过设定阈值，开始处理合同。",
     "pipeline.detectEntryAirportPage.focus.recognition.Succeeded": "🟨🔻退出当前机场",
-    "pipeline.detectFilter.focus.action.Starting": "🔽展开筛选器，并检查过滤器...",
-    "pipeline.detectFilterActionRequiringButton.focus.action.Starting": "🗳️筛选行动事件...",
     "pipeline.function.process.page2page.focus.Node.NextList.Starting": "🔁切换页面",
     "pipeline.function.process.page2page.focus.Node.NextList.Failed": "⌛切换页面过程识别超时，重新定位所在页面",
     "pipeline.function.disappearing.homePage.focus.Node.NextList.Starting": "📅前置页面：主页",
