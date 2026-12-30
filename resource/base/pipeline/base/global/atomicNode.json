@@ -1664,13 +1664,7 @@
     },
     "__ocrFilterNotZero__": {
         "recognition": "OCR",
-        //ROI固定截图右边起始70px宽度的识别区域
-        "roi": [
-            -70,
-            0,
-            70,
-            0
-        ],
+        "roi": "locateAirlineCardListFilterList",
         "expected": ["\\(?(\\d+\\/(?!0)\\d+)\\)?"]
     },
     "__cstOffsetTowerInfo2SpeedUpSlide__": {
@@ -1691,7 +1685,7 @@
         }
     },
     "__cmatchTowerControlEntry__": {
-        //在延时卡片中点击全部控制器的延时控制卡片
+        // 在延时卡片中点击全部控制器的延时控制卡片
         "recognition": {
             "type": "ColorMatch",
             "param": {

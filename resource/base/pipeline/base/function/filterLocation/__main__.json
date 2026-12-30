@@ -1,4 +1,18 @@
 {
+    "locateAirlineCardListFilterList": {
+        "max_hit": 1,
+        "recognition": {
+            "type": "And",
+            "param": {
+                "all_of": [
+                    "__classifyEntryAirportPage__",
+                    "__detectAirlineCardListFilterListV__",
+                    "__cstReverseAirlineCardListFilterList__"
+                ],
+                "box_index": 2
+            }
+        }
+    },
     "detectFilter": {
         //默认打开过滤器
         "recognition": {

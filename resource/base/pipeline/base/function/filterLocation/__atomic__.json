@@ -1,4 +1,47 @@
 {
+    "__detectAirlineCardListFilterListV__": {
+        "recognition": {
+            "type": "NeuralNetworkDetect",
+            "param": {
+                "expected": [
+                    "filterPressed",
+                    "filter",
+                    "filterArrivalPressed",
+                    "filterArrival",
+                    "filterAirplaneOnAirportPressed",
+                    "filterAirplaneOnAirport",
+                    "filterDeparturePressed",
+                    "filterDeparture",
+                    "filterFavoritePressed",
+                    "filterFavorite",
+                    "filterActionRequirePressed",
+                    "filterActionRequire",
+                    "filterUniquePressed",
+                    "filterUnique"
+                ],
+                "model": "MaaWoA-widget.onnx",
+                "order_by": "Score"
+            }
+        }
+    },
+    "__cstReverseAirlineCardListFilterList__": {
+        "recognition": {
+            "type": "Custom",
+            "param": {
+                "custom_recognition": "rectOffset",
+                "custom_recognition_param": {
+                    "node_name": "__detectAirlineCardListFilterListV__",
+                    "offset": [
+                        "-0.1*w",
+                        "-y",
+                        "-x-0.9*w+W",
+                        "-h+H"
+                    ],
+                    "filter": false
+                }
+            }
+        }
+    },
     "__detectDefaultAirlineCardListFilterSet__": {
         "recognition": {
             "type": "NeuralNetworkDetect",
