@@ -55,6 +55,9 @@
                 "box_index": 1
             }
         },
+        "action": "Click",
+        "repeat": 2,
+        "repeat_delay": 200,
         "post_wait_freezes": {
             "time": 500,
             "method": 3,
