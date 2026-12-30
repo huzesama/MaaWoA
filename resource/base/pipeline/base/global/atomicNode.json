@@ -49,30 +49,6 @@
             }
         }
     },
-    "__cstExcludeMenuB__": {
-        "recognition": {
-            "type": "Custom",
-            "param": {
-                "custom_recognition": "inverseDiff",
-                "custom_recognition_param": {
-                    "filter_node_name": "locateMenuButton",
-                    "exclude_node_name": "__cmatchMenuBackground__"
-                }
-            }
-        }
-    },
-    "__cstExcludeMenuF__": {
-        "recognition": {
-            "type": "Custom",
-            "param": {
-                "custom_recognition": "inverseDiff",
-                "custom_recognition_param": {
-                    "filter_node_name": "locateMenuButton",
-                    "exclude_node_name": "__cmatchMenuForeground__"
-                }
-            }
-        }
-    },
     "__cmatchYellowButtonByROI__": {
         "recognition": {
             "type": "ColorMatch",
