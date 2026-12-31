@@ -50,6 +50,7 @@
     "dockerFunction": {
         // next node的enabled应默认false
         "next": [
+            "[JumpBack]locateAirlineCardListFilterList", // max_hit=1
             "extendTower",
             "check&entryContractManagerRedPoint",
             "finishWithDelay"

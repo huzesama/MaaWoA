@@ -33,25 +33,6 @@
             }
         }
     },
-    "dailyUniqueContract.checkRemainingUniqueContrtactsQuantity": {
-        //OCR特殊入港的字符串，由dailyUniqueCompare.py引用
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": "dailyUniqueContract.textBinarizationFilterUniqueBox",
-                "expected": [
-                    "^\\d+/\\d+$"
-                ],
-                "replace": [
-                    [
-                        "\\|",
-                        "/"
-                    ]
-                ],
-                "only_rec": true
-            }
-        }
-    },
     "dailyUniqueContract.entryHandleUnique": {
         //判断是否进入特殊入港处理的节点
         "recognition": {
@@ -60,17 +41,7 @@
                 "all_of": [
                     "dailyUniqueContract.detectFilterUniqueBox",
                     "dailyUniqueContract.textBinarizationFilterUniqueBox",
-                    {
-                        "recognition": {
-                            "type": "Custom",
-                            "param": {
-                                "custom_recognition": "dailyUniqueCompare",
-                                "custom_recognition_param": {
-                                    "threshold": 60 //通过interface option 阈值覆写
-                                }
-                            }
-                        }
-                    }
+                    "__dailyUniqueContract.entryHandlingCondition__"
                 ]
             }
         },
@@ -82,14 +53,10 @@
         }
     },
     "dailyUniqueContract.continueHandleUnique": {
-        //判断是否继续特殊入港处理的节点//filterUniquePressed需要强化学习
         "recognition": {
-            "type": "Custom",
+            "type": "And",
             "param": {
-                "custom_recognition": "dailyUniqueCompare",
-                "custom_recognition_param": {
-                    "threshold": 10 //通过interface option 阈值覆写
-                }
+                "all_of": ["__dailyUniqueContract.exitHandlingCondition__"]
             }
         },
         "next": [

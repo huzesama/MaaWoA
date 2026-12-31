@@ -75,7 +75,7 @@
                     "label": "$pi.task.option.acceptDailyUniqueContractsType.dailyUniqueContractsHandleThreshold.dailyUniqueContractsUpper.name",
                     "description": "$pi.task.option.acceptDailyUniqueContractsType.dailyUniqueContractsHandleThreshold.dailyUniqueContractsUpper.description",
                     "default": "60",
-                    "pipeline_type": "int",
+                    "pipeline_type": "string",
                     "verify": "^\\d+$"
                 },
                 {
@@ -83,45 +83,16 @@
                     "label": "$pi.task.option.acceptDailyUniqueContractsType.dailyUniqueContractsHandleThreshold.dailyUniqueContractsLower.name",
                     "description": "$pi.task.option.acceptDailyUniqueContractsType.dailyUniqueContractsHandleThreshold.dailyUniqueContractsLower.description",
                     "default": "10",
-                    "pipeline_type": "int",
+                    "pipeline_type": "string",
                     "verify": "^\\d+$"
                 }
             ],
             "pipeline_override": {
-                "dailyUniqueContract.entryHandleUnique": {
-                    //主要更改阈值
-                    "recognition": {
-                        "type": "And",
-                        "param": {
-                            "all_of": [
-                                "dailyUniqueContract.detectFilterUniqueBox",
-                                "dailyUniqueContract.textBinarizationFilterUniqueBox",
-                                {
-                                    "recognition": {
-                                        "type": "Custom",
-                                        "param": {
-                                            "custom_recognition": "dailyUniqueCompare",
-                                            "custom_recognition_param": {
-                                                "threshold": "{dailyUniqueContractsUpper}"
-                                            }
-                                        }
-                                    }
-                                }
-                            ]
-                        }
-                    }
+                "__dailyUniqueContract.entryHandlingCondition__": {
+                    "condition": "$2 > {dailyUniqueContractsUpper}"
                 },
-                "dailyUniqueContract.continueHandleUnique": {
-                    //主要更改阈值
-                    "recognition": {
-                        "type": "Custom",
-                        "param": {
-                            "custom_recognition": "dailyUniqueCompare",
-                            "custom_recognition_param": {
-                                "threshold": "{dailyUniqueContractsLower}"
-                            }
-                        }
-                    }
+                "__dailyUniqueContract.exitHandlingCondition__": {
+                    "condition": "$2 > {dailyUniqueContractsLower}"
                 }
             }
         }

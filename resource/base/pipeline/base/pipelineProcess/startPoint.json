@@ -52,7 +52,7 @@
             "detectAitportList"
         ], // next列表由任务dailyUniqueArrival覆写
         "on_error": [
-            "finishWithDelay"
+            "checkAll"
         ]
     },
     "detectHomePage": {

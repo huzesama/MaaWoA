@@ -2,7 +2,6 @@ from importlib import import_module
 
 RECO_MODULES = (
     "crewUsedCompare",
-    "dailyUniqueCompare",
     "freezeCheck",
     "roiManager",
     "rectOffset",

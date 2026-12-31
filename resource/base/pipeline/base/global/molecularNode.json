@@ -33,18 +33,6 @@
             }
         }
     },
-    "__conditionExcludeMenu__": {
-        // 任意一个命中则判定为menu不存在或menu之上存在遮罩
-        "recognition": {
-            "type": "Or",
-            "param": {
-                "any_of": [
-                    "__cstExcludeMenuB__",
-                    "__cstExcludeMenuF__"
-                ]
-            }
-        }
-    },
     "__combinationMatchLoading__": {
         "recognition": {
             "type": "Or",

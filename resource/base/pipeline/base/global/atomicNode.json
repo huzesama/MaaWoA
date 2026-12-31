@@ -49,30 +49,6 @@
             }
         }
     },
-    "__cstExcludeMenuB__": {
-        "recognition": {
-            "type": "Custom",
-            "param": {
-                "custom_recognition": "inverseDiff",
-                "custom_recognition_param": {
-                    "filter_node_name": "locateMenuButton",
-                    "exclude_node_name": "__cmatchMenuBackground__"
-                }
-            }
-        }
-    },
-    "__cstExcludeMenuF__": {
-        "recognition": {
-            "type": "Custom",
-            "param": {
-                "custom_recognition": "inverseDiff",
-                "custom_recognition_param": {
-                    "filter_node_name": "locateMenuButton",
-                    "exclude_node_name": "__cmatchMenuForeground__"
-                }
-            }
-        }
-    },
     "__cmatchYellowButtonByROI__": {
         "recognition": {
             "type": "ColorMatch",
@@ -1260,6 +1236,12 @@
             "type": "ColorMatch",
             "param": {
                 "roi": "__cstReverseHandlingLimitUnknow__",
+                "roi_offset": [
+                    -1,
+                    -2,
+                    2,
+                    4
+                ],
                 "method": 40,
                 "lower": [
                     4,
@@ -1283,8 +1265,8 @@
                 "roi_offset": [
                     -1,
                     -2,
-                    1,
-                    2
+                    2,
+                    4
                 ],
                 "method": 40,
                 "lower": [
@@ -1306,6 +1288,12 @@
             "type": "ColorMatch",
             "param": {
                 "roi": "__cstReverseHandlingLimitUnknowButton__",
+                "roi_offset": [
+                    -1,
+                    -2,
+                    2,
+                    4
+                ],
                 "method": 40,
                 "lower": [
                     84,
@@ -1676,13 +1664,7 @@
     },
     "__ocrFilterNotZero__": {
         "recognition": "OCR",
-        //ROI固定截图右边起始70px宽度的识别区域
-        "roi": [
-            -70,
-            0,
-            70,
-            0
-        ],
+        "roi": "locateAirlineCardListFilterList",
         "expected": ["\\(?(\\d+\\/(?!0)\\d+)\\)?"]
     },
     "__cstOffsetTowerInfo2SpeedUpSlide__": {
@@ -1703,7 +1685,7 @@
         }
     },
     "__cmatchTowerControlEntry__": {
-        //在延时卡片中点击全部控制器的延时控制卡片
+        // 在延时卡片中点击全部控制器的延时控制卡片
         "recognition": {
             "type": "ColorMatch",
             "param": {

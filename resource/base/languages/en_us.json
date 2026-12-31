@@ -71,8 +71,6 @@
     "pipeline.detectAitportListEnd.focus.recognition.Succeeded": "🟨No airports with pending unique arrival contracts found",
     "pipeline.entryHandleUnique.focus.recognition.Succeeded": "🟨🔺Exceeded threshold, starting contract processing.",
     "pipeline.detectEntryAirportPage.focus.recognition.Succeeded": "🟨🔻Exiting current airport",
-    "pipeline.detectFilter.focus.action.Starting": "🔽Expanding filter and checking filters...",
-    "pipeline.detectFilterActionRequiringButton.focus.action.Starting": "🗳️Filtering action events...",
     "pipeline.function.process.page2page.focus.Node.NextList.Starting": "🔁Switching page",
     "pipeline.function.process.page2page.focus.Node.NextList.Failed": "⌛Timeout during page switching recognition, re-locating current page",
     "pipeline.function.disappearing.homePage.focus.Node.NextList.Starting": "📅Previous page: Home page",
