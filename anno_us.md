@@ -1,4 +1,4 @@
-# 📰 News
+# 📰 🎆2027 · Happy new year
 
 If you purchased this program by paying, please request a refund immediately and report it. This project is free and open source.
 
