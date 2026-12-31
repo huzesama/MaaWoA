@@ -48,6 +48,7 @@
             "param": {
                 // expected受选项enableTower覆写
                 "expected": [
+                    "filter",
                     "filterActionRequire",
                     "filterArrivalPressed",
                     "filterAirplaneOnAirportPressed",
