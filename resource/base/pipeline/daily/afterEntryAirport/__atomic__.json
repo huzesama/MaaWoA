@@ -1,0 +1,56 @@
+{
+    "__dailyUniqueContract.entryHandlingCondition__": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": "dailyUniqueContract.textBinarizationFilterUniqueBox",
+                "expected": [
+                    "(\\d+)/(\\d+)"
+                ],
+                "condition": "$2 > 45",
+                "replace": [
+                    [
+                        "\\|",
+                        "/"
+                    ],
+                    [
+                        "\\(",
+                        ""
+                    ],
+                    [
+                        "\\)",
+                        ""
+                    ]
+                ],
+                "only_rec": true
+            }
+        }
+    },
+    "__dailyUniqueContract.exitHandlingCondition__": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": "dailyUniqueContract.textBinarizationFilterUniqueBox",
+                "expected": [
+                    "(\\d+)/(\\d+)"
+                ],
+                "condition": "$2 > 15",
+                "replace": [
+                    [
+                        "\\|",
+                        "/"
+                    ],
+                    [
+                        "\\(",
+                        ""
+                    ],
+                    [
+                        "\\)",
+                        ""
+                    ]
+                ],
+                "only_rec": true
+            }
+        }
+    }
+}

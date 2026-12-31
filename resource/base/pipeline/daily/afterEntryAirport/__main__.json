@@ -1,0 +1,71 @@
+{
+    "dailyUniqueContract.detectFilterUniqueBox": {
+        //检测过滤器的特殊入港筛选按钮位置
+        "recognition": {
+            "type": "NeuralNetworkDetect",
+            "param": {
+                "expected": [
+                    "filterUnique",
+                    "filterUniquePressed"
+                ],
+                "model": "MaaWoA-widget.onnx"
+            }
+        }
+    },
+    "dailyUniqueContract.textBinarizationFilterUniqueBox": {
+        //对FilterUniqueBox二值化
+        "recognition": {
+            "type": "ColorMatch",
+            "param": {
+                "roi": "dailyUniqueContract.detectFilterUniqueBox",
+                "method": 40,
+                "lower": [
+                    93,
+                    13,
+                    222
+                ],
+                "upper": [
+                    115,
+                    35,
+                    244
+                ],
+                "connected": true
+            }
+        }
+    },
+    "dailyUniqueContract.entryHandleUnique": {
+        //判断是否进入特殊入港处理的节点
+        "recognition": {
+            "type": "And",
+            "param": {
+                "all_of": [
+                    "dailyUniqueContract.detectFilterUniqueBox",
+                    "dailyUniqueContract.textBinarizationFilterUniqueBox",
+                    "__dailyUniqueContract.entryHandlingCondition__"
+                ]
+            }
+        },
+        "next": [
+            "startLoopAction"
+        ],
+        "focus": {
+            "Node.Recognition.Succeeded": "$pipeline.entryHandleUnique.focus.recognition.Succeeded"
+        }
+    },
+    "dailyUniqueContract.continueHandleUnique": {
+        "recognition": {
+            "type": "And",
+            "param": {
+                "all_of": ["__dailyUniqueContract.exitHandlingCondition__"]
+            }
+        },
+        "next": [
+            "[JumpBack]locateAirlineCardList", // max_hit=1
+            "[JumpBack]actionRequiringSelect",
+            "actionRequiringSelectDeparture",
+            "actionRequireSelectBribeType",
+            "entryDocker",
+            "finishWithDelay"
+        ]
+    }
+}

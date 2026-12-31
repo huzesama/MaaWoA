@@ -1,38 +1,4 @@
 {
-    "dailyUniqueContract.detectFilterUniqueBox": {
-        //检测过滤器的特殊入港筛选按钮位置
-        "recognition": {
-            "type": "NeuralNetworkDetect",
-            "param": {
-                "expected": [
-                    "filterUnique",
-                    "filterUniquePressed"
-                ],
-                "model": "MaaWoA-widget.onnx"
-            }
-        }
-    },
-    "dailyUniqueContract.textBinarizationFilterUniqueBox": {
-        //对FilterUniqueBox二值化
-        "recognition": {
-            "type": "ColorMatch",
-            "param": {
-                "roi": "dailyUniqueContract.detectFilterUniqueBox",
-                "method": 40,
-                "lower": [
-                    93,
-                    13,
-                    222
-                ],
-                "upper": [
-                    115,
-                    35,
-                    244
-                ],
-                "connected": true
-            }
-        }
-    },
     "dailyUniqueContract.checkRemainingUniqueContrtactsQuantity": {
         //OCR特殊入港的字符串，由dailyUniqueCompare.py引用
         "recognition": {
@@ -52,53 +18,4 @@
             }
         }
     },
-    "dailyUniqueContract.entryHandleUnique": {
-        //判断是否进入特殊入港处理的节点
-        "recognition": {
-            "type": "And",
-            "param": {
-                "all_of": [
-                    "dailyUniqueContract.detectFilterUniqueBox",
-                    "dailyUniqueContract.textBinarizationFilterUniqueBox",
-                    {
-                        "recognition": {
-                            "type": "Custom",
-                            "param": {
-                                "custom_recognition": "dailyUniqueCompare",
-                                "custom_recognition_param": {
-                                    "threshold": 60 //通过interface option 阈值覆写
-                                }
-                            }
-                        }
-                    }
-                ]
-            }
-        },
-        "next": [
-            "startLoopAction"
-        ],
-        "focus": {
-            "Node.Recognition.Succeeded": "$pipeline.entryHandleUnique.focus.recognition.Succeeded"
-        }
-    },
-    "dailyUniqueContract.continueHandleUnique": {
-        //判断是否继续特殊入港处理的节点//filterUniquePressed需要强化学习
-        "recognition": {
-            "type": "Custom",
-            "param": {
-                "custom_recognition": "dailyUniqueCompare",
-                "custom_recognition_param": {
-                    "threshold": 10 //通过interface option 阈值覆写
-                }
-            }
-        },
-        "next": [
-            "[JumpBack]locateAirlineCardList", // max_hit=1
-            "[JumpBack]actionRequiringSelect",
-            "actionRequiringSelectDeparture",
-            "actionRequireSelectBribeType",
-            "entryDocker",
-            "finishWithDelay"
-        ]
-    }
 }
