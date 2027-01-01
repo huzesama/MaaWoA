@@ -1611,17 +1611,29 @@
             }
         }
     },
+    "__cstOffsetDockerTowerLEDLocation__": {
+        "recognition": {
+            "type": "Custom",
+            "param": {
+                "custom_recognition": "rectOffset",
+                "custom_recognition_param": {
+                    "node_name": "__cmatchDockerTowerLEDLocation__",
+                    "filter": false,
+                    "offset": [
+                        "0.2*w",
+                        "0.2*h",
+                        "-0.4*w",
+                        "-0.4*h"
+                    ]
+                }
+            }
+        }
+    },
     "__cmatchDockerTowerLEDbeRED__": {
         "recognition": {
             "type": "ColorMatch",
             "param": {
-                "roi": "__cmatchDockerTowerLEDLocation__",
-                "roi_offset": [
-                    8,
-                    8,
-                    -16,
-                    -16
-                ],
+                "roi": "__cstOffsetDockerTowerLEDLocation__",
                 "method": 40,
                 "lower": [
                     [

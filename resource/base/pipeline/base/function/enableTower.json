@@ -8,6 +8,7 @@
                 "all_of": [
                     "__cstGetDockerTower__",
                     "__cmatchDockerTowerLEDLocation__",
+                    "__cstOffsetDockerTowerLEDLocation__",
                     "__cmatchDockerTowerLEDbeRED__",
                     "__ocrFilterNotZero__"
                 ]
