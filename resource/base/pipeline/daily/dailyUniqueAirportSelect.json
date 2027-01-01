@@ -82,7 +82,7 @@
         }
     },
     "dailyUniqueContract.detectAitportListEnd": {
-        //当滑动机场选择列表出现最后一个机场的IATA时结束此任务（当前版本最后一个IATA为CNN）
+        //当滑动机场选择列表出现最后一个机场的IATA时结束此任务（当前版本最后一个IATA为JAC）
         "recognition": {
             "type": "OCR",
             "param": {
@@ -94,7 +94,8 @@
                     0
                 ],
                 "expected": [
-                    "CNN"
+                    "(?i)jac",
+                    "(?i)jackson hole"
                 ]
             }
         },

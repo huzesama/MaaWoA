@@ -701,6 +701,30 @@
                             ]
                         }
                     }
+                },
+                {
+                    "name": "JAC",
+                    "icon": "resource/base/image/IATA/us.png",
+                    "pipeline_override": {
+                        "ocrAirport_infoIATA": {
+                            "expected": [
+                                "(?i)jac",
+                                "(?i)jackson hole"
+                            ]
+                        },
+                        "ocrAirportListIATA": {
+                            "expected": [
+                                "(?i)jac",
+                                "(?i)jackson hole"
+                            ]
+                        },
+                        "selectTargetIATA": {
+                            "expected": [
+                                "(?i)jac",
+                                "(?i)jackson hole"
+                            ]
+                        }
+                    }
                 }
             ],
             "default_case": "INN"
