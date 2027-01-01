@@ -148,9 +148,5 @@
     "finishWithDelay": {
         //用于跳回JumpBack的父节点、结束节点链等功能并延时3s
         "pre_delay": 3000
-    },
-    "finishWithCapture": {
-        //用于跳回JumpBack的父节点、结束节点链等功能并截图到日志
-        "action": "Screencap"
     }
 }

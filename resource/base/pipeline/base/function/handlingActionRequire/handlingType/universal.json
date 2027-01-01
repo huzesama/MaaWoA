@@ -39,8 +39,7 @@
             "[JumpBack]YellowButton_inFlight_infoNoDisappearing",
             "[JumpBack]detectLoadingShortOnce",
             "[JumpBack]Flight_infoNotCovered",
-            "handlingContractUpgradeCard",
-            "finishWithCapture"
+            "handlingContractUpgradeCard"
         ]
     }
 }

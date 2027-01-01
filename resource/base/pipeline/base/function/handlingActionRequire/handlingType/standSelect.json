@@ -15,7 +15,7 @@
             "clickFlight_infoYellowButtonWithCache",
             "baseStandSelect",
             "resetStandSelectList",
-            "finishWithCapture"
+            "finishNode"
         ],
         "focus": {
             "Node.Recognition.Succeeded": "$pipeline.actionRequireStandSelect.focus.Node.Recognition.Succeeded"

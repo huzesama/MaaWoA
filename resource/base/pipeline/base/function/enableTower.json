@@ -54,8 +54,7 @@
         "post_wait_freezes": 100,
         "next": [
             "locateSpeedUpSlide",
-            "enableTower",
-            "finishWithCapture"
+            "enableTower"
         ] // next列表由选项towerSpeedUpControl覆盖
     },
     "locateSpeedUpSlide": {

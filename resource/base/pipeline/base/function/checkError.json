@@ -1,6 +1,5 @@
 {
     "checkAll": {
-        "action": "Screencap",
         "next": [
             "checkUpgradeCard",
             "popErrorCard",
