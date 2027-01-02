@@ -1,6 +1,6 @@
 {
     "Default": {
-        "timeout": 3000,
+        "timeout": 8000,
         "on_error": [
             "detectPage"
         ]
