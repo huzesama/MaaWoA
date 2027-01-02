@@ -1,0 +1,140 @@
+{
+    "__classifyLoadingPage__": {
+        "recognition": {
+            "type": "NeuralNetworkClassify",
+            "param": {
+                "expected": [
+                    "loadingPage"
+                ],
+                "model": "MaaWoA-page-cls.onnx",
+                "labels": [
+                    "airportSelectPage",
+                    "contractPage",
+                    "entryAirportPage",
+                    "errorPage",
+                    "homePage",
+                    "inboxPage",
+                    "loadingPage",
+                    "otherPage",
+                    "setPage",
+                    "towerPage"
+                ]
+            }
+        }
+    },
+    "__classifyAirportSelectPage__": {
+        "recognition": {
+            "type": "NeuralNetworkClassify",
+            "param": {
+                "expected": [
+                    "airportSelectPage"
+                ],
+                "model": "MaaWoA-page-cls.onnx",
+                "labels": [
+                    "airportSelectPage",
+                    "contractPage",
+                    "entryAirportPage",
+                    "errorPage",
+                    "homePage",
+                    "inboxPage",
+                    "loadingPage",
+                    "otherPage",
+                    "setPage",
+                    "towerPage"
+                ]
+            }
+        }
+    },
+    "__classifyEntryAirportPage__": {
+        "recognition": {
+            "type": "NeuralNetworkClassify",
+            "param": {
+                "expected": [
+                    "entryAirportPage"
+                ],
+                "model": "MaaWoA-page-cls.onnx",
+                "labels": [
+                    "airportSelectPage",
+                    "contractPage",
+                    "entryAirportPage",
+                    "errorPage",
+                    "homePage",
+                    "inboxPage",
+                    "loadingPage",
+                    "otherPage",
+                    "setPage",
+                    "towerPage"
+                ]
+            }
+        }
+    },
+    "__classifyTowerPage__": {
+        "recognition": {
+            "type": "NeuralNetworkClassify",
+            "param": {
+                "expected": [
+                    "towerPage"
+                ],
+                "model": "MaaWoA-page-cls.onnx",
+                "labels": [
+                    "airportSelectPage",
+                    "contractPage",
+                    "entryAirportPage",
+                    "errorPage",
+                    "homePage",
+                    "inboxPage",
+                    "loadingPage",
+                    "otherPage",
+                    "setPage",
+                    "towerPage"
+                ]
+            }
+        }
+    },
+    "__classifyHomePage__": {
+        "recognition": {
+            "type": "NeuralNetworkClassify",
+            "param": {
+                "expected": [
+                    "homePage"
+                ],
+                "model": "MaaWoA-page-cls.onnx",
+                "labels": [
+                    "airportSelectPage",
+                    "contractPage",
+                    "entryAirportPage",
+                    "errorPage",
+                    "homePage",
+                    "inboxPage",
+                    "loadingPage",
+                    "otherPage",
+                    "setPage",
+                    "towerPage"
+                ]
+            }
+        }
+    },
+    "__classifyContractPage__": {
+        "recognition": {
+            "type": "NeuralNetworkClassify",
+            "param": {
+                "expected": [
+                    "contractPage"
+                ],
+                "model": "MaaWoA-page-cls.onnx",
+                "labels": [
+                    "airportSelectPage",
+                    "contractPage",
+                    "entryAirportPage",
+                    "errorPage",
+                    "homePage",
+                    "inboxPage",
+                    "loadingPage",
+                    "otherPage",
+                    "setPage",
+                    "towerPage"
+                ]
+            }
+        }
+    }
+}

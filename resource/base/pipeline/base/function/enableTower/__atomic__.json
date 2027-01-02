@@ -1,0 +1,181 @@
+{
+    "__cstGetDockerTower__": {
+        "max_hit": 1,
+        //缓存DockerTower
+        "recognition": {
+            "type": "Custom",
+            "param": {
+                "custom_recognition": "roiManager",
+                "custom_recognition_param": {
+                    "roi_name": "__DockTower__",
+                    "model": "MaaWoA-widget.onnx",
+                    "expected": "dockerTower"
+                }
+            }
+        }
+    },
+    "__cmatchDockerTowerLEDLocation__": {
+        "recognition": {
+            "type": "ColorMatch",
+            "param": {
+                "roi": "__cstGetDockerTower__",
+                "method": 40,
+                "lower": [
+                    94,
+                    145,
+                    51
+                ],
+                "upper": [
+                    116,
+                    167,
+                    73
+                ],
+                "connected": true,
+                "count": 1511,
+                "order_by": "Horizontal",
+                "index": -1
+            }
+        }
+    },
+    "__cstOffsetDockerTowerLEDLocation__": {
+        "recognition": {
+            "type": "Custom",
+            "param": {
+                "custom_recognition": "rectOffset",
+                "custom_recognition_param": {
+                    "node_name": "__cmatchDockerTowerLEDLocation__",
+                    "filter": false,
+                    "offset": [
+                        "0.2*w",
+                        "0.2*h",
+                        "-0.4*w",
+                        "-0.4*h"
+                    ]
+                }
+            }
+        }
+    },
+    "__cmatchDockerTowerLEDbeRED__": {
+        "recognition": {
+            "type": "ColorMatch",
+            "param": {
+                "roi": "__cstOffsetDockerTowerLEDLocation__",
+                "method": 40,
+                "lower": [
+                    [
+                        169,
+                        132,
+                        241
+                    ],
+                    [
+                        0,
+                        69,
+                        176
+                    ],
+                    [
+                        94,
+                        57,
+                        117
+                    ]
+                ],
+                "upper": [
+                    [
+                        179,
+                        156,
+                        255
+                    ],
+                    [
+                        25,
+                        156,
+                        255
+                    ],
+                    [
+                        116,
+                        79,
+                        139
+                    ]
+                ],
+                "connected": true,
+                "count": 20
+            }
+        }
+    },
+    "__cstGetTower_info__": {
+        //缓存塔台页的延时卡片
+        "recognition": {
+            "type": "Custom",
+            "param": {
+                "custom_recognition": "roiManager",
+                "custom_recognition_param": {
+                    "roi_name": "__TowerInfo__",
+                    "model": "MaaWoA-card.onnx",
+                    "expected": "tower_info"
+                }
+            }
+        }
+    },
+    "__cmatchTowerControlEntry__": {
+        // 在延时卡片中点击全部控制器的延时控制卡片
+        "recognition": {
+            "type": "ColorMatch",
+            "param": {
+                "roi": "__cstGetTower_info__",
+                "method": 40,
+                "lower": [
+                    93,
+                    19,
+                    192
+                ],
+                "upper": [
+                    115,
+                    41,
+                    214
+                ],
+                "connected": true,
+                "count": 800,
+                "order_by": "Vertical",
+                "index": -1
+            }
+        }
+    },
+    "__cmatchSlideBlock__": {
+        //寻找滑块特征
+        "recognition": {
+            "type": "ColorMatch",
+            "param": {
+                "roi": "locateSpeedUpSlide",
+                "method": 40,
+                "lower": [
+                    62,
+                    92,
+                    220
+                ],
+                "upper": [
+                    84,
+                    114,
+                    242
+                ],
+                "connected": true,
+                "count": 445,
+                "order_by": "Vertical"
+            }
+        }
+    },
+    "__cstOffsetSlideBlock2Block__": {
+        "recognition": {
+            "type": "Custom",
+            "param": {
+                "custom_recognition": "rectOffset",
+                "custom_recognition_param": {
+                    "node_name": "__cmatchSlideBlock__",
+                    "offset": [
+                        "+w-h",
+                        0,
+                        "-w+h",
+                        0
+                    ]
+                }
+            }
+        }
+    }
+}

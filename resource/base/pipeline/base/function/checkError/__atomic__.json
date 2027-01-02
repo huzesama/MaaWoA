@@ -1,0 +1,20 @@
+{
+    "__detectErrorCard__": {
+        "recognition": {
+            "type": "NeuralNetworkDetect",
+            "param": {
+                "expected": "errorCard",
+                "model": "MaaWoA-card.onnx"
+            }
+        }
+    },
+    "__detectContractUpgradeCard__": {
+        "recognition": {
+            "type": "NeuralNetworkDetect",
+            "param": {
+                "expected": "contractUpgradeCard",
+                "model": "MaaWoA-card.onnx"
+            }
+        }
+    }
+}

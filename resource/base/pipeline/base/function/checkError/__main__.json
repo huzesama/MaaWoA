@@ -80,15 +80,7 @@
             "type": "And",
             "param": {
                 "all_of": [
-                    {
-                        "recognition": {
-                            "type": "NeuralNetworkDetect",
-                            "param": {
-                                "expected": "contractUpgradeCard",
-                                "model": "MaaWoA-card.onnx"
-                            }
-                        }
-                    },
+                    "__detectContractUpgradeCard__",
                     "__cmatchYellowButtonNoROI__"
                 ],
                 "box_index": 1
